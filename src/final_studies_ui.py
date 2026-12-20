@@ -105,5 +105,7 @@ def comparison_confirmation(record):
             chosen=st.session_state.get('chosen_reference_id')
             apply_farm(st.session_state,record,confirmed,ok)
             st.session_state['chosen_reference_id']=chosen
-            if context is not None:st.session_state['applied_farm_context']=context
+            if context is not None:
+                from .farm_context import bind_context
+                bind_context(st.session_state,record,context.get('values'))
             checkpoint_farm(st.session_state);st.rerun()
