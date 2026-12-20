@@ -1,0 +1,133 @@
+{
+  "stage": "5-5_visual_refinement",
+  "created_at": "2026-12-19T15:19:47.102050+00:00",
+  "tests": [
+    {
+      "suite": "test_benchmark",
+      "tests": 19,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "web_checks",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "dashboard_checks",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "visualization_checks",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "input_checks",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "model_review_checks",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "model_artifact_checks",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "new_team_data_checks",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "smartfarmkorea_checks",
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "smartfarmkorea_integration_checks",
+      "tests": 26,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "smartfarmkorea_multiscale_checks",
+      "tests": 32,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "factor_research_checks",
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "factor_research_refinement_checks",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    }
+  ],
+  "total": 189,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "current_run_preservation": {
+    "files": 146,
+    "unchanged": true
+  },
+  "stage_start_preservation": {
+    "files": 851,
+    "unchanged": true
+  },
+  "git_current_run_unchanged": true,
+  "git_stage_start_unchanged": true,
+  "service_use_allowed": false,
+  "model_artifacts_changed": false,
+  "browser": {
+    "before_refinement": "user_confirmed_pc_metrics_chart_variable_cards",
+    "after_refinement": "unverified",
+    "mobile": "unverified",
+    "note": "사용자 PC 확인과 AppTest 자동 검증을 구분한다. 이번 수정 후 실제 브라우저 검증은 수행하지 않음."
+  },
+  "passed": true
+}

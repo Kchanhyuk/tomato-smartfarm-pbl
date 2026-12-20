@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0",
+  "model_version": "0.1.0-research",
+  "created_at": "2026-12-19T02:42:51.707675+00:00",
+  "service_use_allowed": false,
+  "hash_note": "해시는 파일 일치 검사이며 외부 파일 신뢰를 보장하지 않음. metadata 해시는 여기, 이 파일 해시는 reports/model_storage/build.json에 기록",
+  "files": [
+    {
+      "path": "environmental_factors/analysis.json",
+      "sha256": "05911dd32a1bfbe80afa5a1bf16c4c2c24a6da8b92dd366084d15559a24597af",
+      "model_id": "environmental_factors",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "environmental_factors/external_coefficients.csv",
+      "sha256": "64d522e3de7cc107eca1d8f6727ab5f1d0185ce4cf0c521a8f1ffe03bcdb170d",
+      "model_id": "environmental_factors",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "environmental_factors/within_coefficients.csv",
+      "sha256": "98b4d24e26885ae56df06208bfb987a39dfcf313b3d35843ba881456e66d55ee",
+      "model_id": "environmental_factors",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "environmental_factors/vif.csv",
+      "sha256": "3965b4d3b40f403958c3e4f87ce85712ac92eb38a96420ef36065f88e36a2ee9",
+      "model_id": "environmental_factors",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "environmental_factors/sensitivity.csv",
+      "sha256": "b3795351301f3fb0c2a1acafd2edf947924ad49844a91161f1de30c7bf509d2c",
+      "model_id": "environmental_factors",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "environmental_factors/loco_predictions.csv",
+      "sha256": "7385fd453bdcb1f39b6fc3ccf50f7e3b3005eca51377baeac35398b85de2f1a7",
+      "model_id": "environmental_factors",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "environmental_factors/training_reference.csv",
+      "sha256": "fc7ba471a5532391815c51f72283775ad7783511312e31dbb84647f9e38b8c4e",
+      "model_id": "environmental_factors",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "environmental_factors/metadata.json",
+      "sha256": "885ea8b0ef58777e3e8655399a432f9e29c26dc2edd51fe273ce88e5dc3bf6f1",
+      "model_id": "environmental_factors",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py",
+      "metadata_revision": "new_team_data_v1",
+      "updated_by": "scripts/review_new_team_data.py"
+    },
+    {
+      "path": "yield_prediction/training_reference.csv",
+      "sha256": "b7d507bb9c085850677f5587d9bae4880fb6e9918e3e7b7bddb3f4557cf89bf3",
+      "model_id": "yield_prediction",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "yield_prediction/model.joblib",
+      "sha256": "737b28b5d8370158ed6470e5f03e9c9460bb637dd5eb82624615fbc4b67d48f0",
+      "model_id": "yield_prediction",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "yield_prediction/coefficients.json",
+      "sha256": "37a5c8195695646155d7b0a25da21b05295f91a7dc336a14c01f82c816cc623a",
+      "model_id": "yield_prediction",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "yield_prediction/evaluation.json",
+      "sha256": "f536d0bd1c61291edbfbd42ba6c166d5460d4d943e88584247291788960e48ab",
+      "model_id": "yield_prediction",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "yield_prediction/metadata.json",
+      "sha256": "c30a7c6a2e95e971c3ba17e2285762b2fe9c43f53c6ec1183af42535bfd0f743",
+      "model_id": "yield_prediction",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py",
+      "metadata_revision": "new_team_data_v1",
+      "updated_by": "scripts/review_new_team_data.py"
+    },
+    {
+      "path": "growth_diagnosis/training_reference.csv",
+      "sha256": "8b0f3396ff4d6751f1ae09a937b813bf17afc9839d98f3af5b4e0b0fbf170a84",
+      "model_id": "growth_diagnosis",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "growth_diagnosis/stage_growth_reference_stats.csv",
+      "sha256": "8940a31d7d133b5e14ca78f30126590894f73b2a991e9ba8b5b4d0423a732dcd",
+      "model_id": "growth_diagnosis",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "growth_diagnosis/evaluation.json",
+      "sha256": "a662b52a6b2b2fda6d0965c8d8343ebb4d82197ce7746f8ed80a36523143e2bd",
+      "model_id": "growth_diagnosis",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "growth_diagnosis/metadata.json",
+      "sha256": "e7c5d09a10e9d967e92a825deacc8f6265466fa1914d6dc8da85ebbdb11931c2",
+      "model_id": "growth_diagnosis",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py",
+      "metadata_revision": "new_team_data_v1",
+      "updated_by": "scripts/review_new_team_data.py"
+    },
+    {
+      "path": "growth_diagnosis/original_condition_centering/model.joblib",
+      "sha256": "331a951b2e086795e7e4b5bd656a5eabfeffcc39d4a086bba1e04c66ce62122c",
+      "model_id": "growth_diagnosis",
+      "variant": "original_condition_centering",
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "growth_diagnosis/original_condition_centering/reference_means.csv",
+      "sha256": "c53a797f8679b38b248040593acca1a1d6603d7b3060a1c3e7a38604c10ec013",
+      "model_id": "growth_diagnosis",
+      "variant": "original_condition_centering",
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "growth_diagnosis/original_condition_centering/global_mean.json",
+      "sha256": "d9e42daa91ae025e787e1f4bd462ac762cde09fd6b14a3d5457662e9ee66cb32",
+      "model_id": "growth_diagnosis",
+      "variant": "original_condition_centering",
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "growth_diagnosis/original_condition_centering/imputer_statistics.json",
+      "sha256": "6c2b861c70936a3af909826cff6547051e0949bba32ff63f0aa9bae0a777b208",
+      "model_id": "growth_diagnosis",
+      "variant": "original_condition_centering",
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "growth_diagnosis/original_condition_centering/metadata.json",
+      "sha256": "23d46d29f63299f89d81b6c5bf968e77646dda82f265af7bb8a65565b36980ae",
+      "model_id": "growth_diagnosis",
+      "variant": "original_condition_centering",
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py",
+      "metadata_revision": "new_team_data_v1",
+      "updated_by": "scripts/review_new_team_data.py"
+    },
+    {
+      "path": "growth_diagnosis/fixed_stage_centering/model.joblib",
+      "sha256": "b379fe9f0febb0b5584598cc6714c86a7e15d1366abbf168f39074eb1af21dbd",
+      "model_id": "growth_diagnosis",
+      "variant": "fixed_stage_centering",
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "growth_diagnosis/fixed_stage_centering/reference_means.csv",
+      "sha256": "6207d99272dade63ea6bb5f86a391249de537822fb224cfd8746d0d7efa89a97",
+      "model_id": "growth_diagnosis",
+      "variant": "fixed_stage_centering",
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "growth_diagnosis/fixed_stage_centering/global_mean.json",
+      "sha256": "d9e42daa91ae025e787e1f4bd462ac762cde09fd6b14a3d5457662e9ee66cb32",
+      "model_id": "growth_diagnosis",
+      "variant": "fixed_stage_centering",
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "growth_diagnosis/fixed_stage_centering/imputer_statistics.json",
+      "sha256": "659a4d3c62dad3ea097f04e3b885093156473b60b30f79ee890547588413fbed",
+      "model_id": "growth_diagnosis",
+      "variant": "fixed_stage_centering",
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "growth_diagnosis/fixed_stage_centering/metadata.json",
+      "sha256": "a085191318e860258d9d864c7b5387d1e89e8466d9a93aad4b710c1a27413568",
+      "model_id": "growth_diagnosis",
+      "variant": "fixed_stage_centering",
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py",
+      "metadata_revision": "new_team_data_v1",
+      "updated_by": "scripts/review_new_team_data.py"
+    },
+    {
+      "path": "reviews/new_team_data_v1.json",
+      "sha256": "65c557715797b5d8895fd067330dd7fd2b0748f06049ac353ed3d0a89e9bce80",
+      "model_id": "supplemental_review",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/review_new_team_data.py"
+    }
+  ],
+  "metadata_revision": "new_team_data_v1",
+  "updated_at": "2026-12-19T09:05:06.626275+00:00",
+  "history": "history/0.1.0-research_before_new_team_data_v1"
+}

@@ -1,0 +1,142 @@
+{
+  "stage": "5-6",
+  "created_at": "2026-12-19T15:43:03.212254+00:00",
+  "tests": [
+    {
+      "suite": "test_benchmark",
+      "tests": 19,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "web_checks",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "dashboard_checks",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "visualization_checks",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "input_checks",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "model_review_checks",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "model_artifact_checks",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "new_team_data_checks",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "smartfarmkorea_checks",
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "smartfarmkorea_integration_checks",
+      "tests": 26,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "smartfarmkorea_multiscale_checks",
+      "tests": 32,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "factor_research_checks",
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "factor_research_refinement_checks",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "yield_research_checks",
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    }
+  ],
+  "total": 206,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "current_run_preservation": {
+    "files": 148,
+    "unchanged": true
+  },
+  "stage_start_preservation": {
+    "files": 860,
+    "unchanged": true
+  },
+  "git_current_run_unchanged": true,
+  "git_stage_start_unchanged": true,
+  "model_artifacts_changed": false,
+  "service_use_allowed": false,
+  "actual_farm_inference": false,
+  "research_inference_scope": "explicit_test_only_assumption_and_observed_domain",
+  "browser": {
+    "pc": "unverified",
+    "mobile": "unverified"
+  },
+  "oof_scatter_and_residuals": "not_provided_missing_stored_oof",
+  "passed": true
+}

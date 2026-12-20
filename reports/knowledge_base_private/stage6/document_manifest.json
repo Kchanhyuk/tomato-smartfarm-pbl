@@ -1,0 +1,453 @@
+{
+  "schema_version": "1.0",
+  "source_url": "https://www.nongsaro.go.kr/portal/ps/psb/psbx/cropEbookLst.ps?menuId=PS65290&sStdPrdlstCode=VC010803&stdPrdlstCode=VC&totalSearchYn=Y",
+  "documents": [
+    {
+      "path": "docs/knowledge_base/official_sources/29 토마토_저화질_단면.pdf",
+      "sha256": "70a46a767fd4cadd2b5b3a9470bb0b6cb4677742e7dfea2c0ef7d6b023ff1c7f",
+      "bytes": 13411860,
+      "type": "official_pdf",
+      "pages": 364,
+      "nonempty_pages": 342,
+      "tables": 178,
+      "status": "text_and_table_candidates",
+      "edition": "2020-12-18 개정9판1쇄; PDF p.5 판권 확인",
+      "license": "표지 p.1 공공누리 제2유형: 출처표시/상업적 이용금지. 제3자 권리·가공본 재배포 범위 별도 검토",
+      "distribution": "local_only_pending_review",
+      "online_byte_identity_verified": false
+    },
+    {
+      "path": "docs/knowledge_base/cultivation/생리적 특성.hwp",
+      "sha256": "8e4431d4fab3feabd58623204a736688adc3ca7b0e5766749c567624fd253649",
+      "bytes": 15360,
+      "type": "user_hwp",
+      "status": "extracted_partial_layout",
+      "paragraphs": 61,
+      "tables": 0,
+      "metadata": {
+        "PIDSI_TITLE": "생리적 특성",
+        "PIDSI_SUBJECT": "",
+        "PIDSI_AUTHOR": "user",
+        "HWPPIDSI_DATE_STR": "2014년 8월 18일 월요일 오후 3:47:03",
+        "PIDSI_KEYWORDS": "",
+        "PIDSI_COMMENTS": "",
+        "PIDSI_LASTAUTHOR": "user",
+        "PIDSI_REVNUMBER": "8, 5, 8, 1546 WIN32LEWindows_7",
+        "PIDSI_CREATE_DTM": "2014-08-18 06:47:03.515000",
+        "PIDSI_LASTSAVE_DTM": "2017-06-25 02:54:19.824000",
+        "PIDSI_LASTPRINTED": "1601-01-01 00:00:00",
+        "PIDSI_PAGECOUNT": "0",
+        "HWPPIDSI_PARACOUNT": "0",
+        "PID_DICTIONARY": null
+      },
+      "image_objects": 0,
+      "missing": "이미지 내 글자/OCR·수식·표 병합/쪽 배치 미검증; HWP 인쇄 쪽번호 복원하지 않음",
+      "body_sha256": "ea5e28b14a65c89b81cdfb7441572ea08a5fd52ab5b84340699817fa6fd3e9cb",
+      "pdf_overlap_candidates": [
+        {
+          "pdf_page": 39,
+          "printed_page": 36,
+          "matched_18char_segments": 10
+        },
+        {
+          "pdf_page": 40,
+          "printed_page": 37,
+          "matched_18char_segments": 27
+        }
+      ],
+      "origin_verified": false,
+      "origin_status": "본문 대응 후보 있음; HWP 자체 판본/원출처 미확인",
+      "retrieval_eligible": false,
+      "canonical_source": "official_pdf",
+      "distribution": "local_only_pending_review",
+      "duplicate_of": null
+    },
+    {
+      "path": "docs/knowledge_base/cultivation/식물적 특성.hwp",
+      "sha256": "91768286a20469024676e00657cd20ff0d782a0b86bfa850d5404bc04e76a739",
+      "bytes": 41984,
+      "type": "user_hwp",
+      "status": "extracted_partial_layout",
+      "paragraphs": 58,
+      "tables": 0,
+      "metadata": {
+        "PIDSI_TITLE": "식물적 특성",
+        "PIDSI_SUBJECT": "",
+        "PIDSI_AUTHOR": "user",
+        "HWPPIDSI_DATE_STR": "2014년 8월 18일 월요일 오후 3:46:39",
+        "PIDSI_KEYWORDS": "",
+        "PIDSI_COMMENTS": "",
+        "PIDSI_LASTAUTHOR": "user",
+        "PIDSI_REVNUMBER": "8, 5, 8, 1546 WIN32LEWindows_7",
+        "PIDSI_CREATE_DTM": "2014-08-18 06:46:39.679000",
+        "PIDSI_LASTSAVE_DTM": "2017-06-25 06:29:42.603000",
+        "PIDSI_LASTPRINTED": "1601-01-01 00:00:00",
+        "PIDSI_PAGECOUNT": "0",
+        "HWPPIDSI_PARACOUNT": "0",
+        "PID_DICTIONARY": null
+      },
+      "image_objects": 1,
+      "missing": "이미지 내 글자/OCR·수식·표 병합/쪽 배치 미검증; HWP 인쇄 쪽번호 복원하지 않음",
+      "body_sha256": "5bce7b28ea3c255ecf15608c97097a6ad9cda584b4972fc4f24e11bccdcd7485",
+      "pdf_overlap_candidates": [
+        {
+          "pdf_page": 36,
+          "printed_page": 33,
+          "matched_18char_segments": 19
+        },
+        {
+          "pdf_page": 37,
+          "printed_page": 34,
+          "matched_18char_segments": 21
+        },
+        {
+          "pdf_page": 38,
+          "printed_page": 35,
+          "matched_18char_segments": 7
+        }
+      ],
+      "origin_verified": false,
+      "origin_status": "본문 대응 후보 있음; HWP 자체 판본/원출처 미확인",
+      "retrieval_eligible": false,
+      "canonical_source": "official_pdf",
+      "distribution": "local_only_pending_review",
+      "duplicate_of": null
+    },
+    {
+      "path": "docs/knowledge_base/cultivation/일반토마토 재배.hwp",
+      "sha256": "c42001664cba58ad98faf14de47bc1780eb6048cc83062b81f9df3d74c0db9bf",
+      "bytes": 1021440,
+      "type": "user_hwp",
+      "status": "extracted_partial_layout",
+      "paragraphs": 295,
+      "tables": 0,
+      "metadata": {
+        "PIDSI_TITLE": "일반토마토",
+        "PIDSI_SUBJECT": "",
+        "PIDSI_AUTHOR": "user",
+        "HWPPIDSI_DATE_STR": "2014년 8월 18일 월요일 오후 3:50:58",
+        "PIDSI_KEYWORDS": "",
+        "PIDSI_COMMENTS": "",
+        "PIDSI_LASTAUTHOR": "user",
+        "PIDSI_REVNUMBER": "8, 5, 8, 1546 WIN32LEWindows_7",
+        "PIDSI_CREATE_DTM": "2014-08-18 06:50:58.905000",
+        "PIDSI_LASTSAVE_DTM": "2017-06-25 06:31:51.141000",
+        "PIDSI_LASTPRINTED": "1601-01-01 00:00:00",
+        "PIDSI_PAGECOUNT": "0",
+        "HWPPIDSI_PARACOUNT": "0",
+        "PID_DICTIONARY": null
+      },
+      "image_objects": 11,
+      "missing": "이미지 내 글자/OCR·수식·표 병합/쪽 배치 미검증; HWP 인쇄 쪽번호 복원하지 않음",
+      "body_sha256": "9dc80ef28b6e31054ed2869d322fe641dcab78eba239c2a9f9e6ec848c964f75",
+      "pdf_overlap_candidates": [
+        {
+          "pdf_page": 71,
+          "printed_page": 68,
+          "matched_18char_segments": 22
+        },
+        {
+          "pdf_page": 72,
+          "printed_page": 69,
+          "matched_18char_segments": 7
+        },
+        {
+          "pdf_page": 73,
+          "printed_page": 70,
+          "matched_18char_segments": 25
+        },
+        {
+          "pdf_page": 75,
+          "printed_page": 72,
+          "matched_18char_segments": 13
+        },
+        {
+          "pdf_page": 76,
+          "printed_page": 73,
+          "matched_18char_segments": 35
+        },
+        {
+          "pdf_page": 77,
+          "printed_page": 74,
+          "matched_18char_segments": 25
+        },
+        {
+          "pdf_page": 78,
+          "printed_page": 75,
+          "matched_18char_segments": 10
+        },
+        {
+          "pdf_page": 79,
+          "printed_page": 76,
+          "matched_18char_segments": 40
+        },
+        {
+          "pdf_page": 80,
+          "printed_page": 77,
+          "matched_18char_segments": 13
+        },
+        {
+          "pdf_page": 81,
+          "printed_page": 78,
+          "matched_18char_segments": 32
+        },
+        {
+          "pdf_page": 82,
+          "printed_page": 79,
+          "matched_18char_segments": 29
+        },
+        {
+          "pdf_page": 83,
+          "printed_page": 80,
+          "matched_18char_segments": 19
+        },
+        {
+          "pdf_page": 84,
+          "printed_page": 81,
+          "matched_18char_segments": 17
+        },
+        {
+          "pdf_page": 90,
+          "printed_page": 87,
+          "matched_18char_segments": 4
+        },
+        {
+          "pdf_page": 91,
+          "printed_page": 88,
+          "matched_18char_segments": 2
+        },
+        {
+          "pdf_page": 93,
+          "printed_page": 90,
+          "matched_18char_segments": 26
+        },
+        {
+          "pdf_page": 94,
+          "printed_page": 91,
+          "matched_18char_segments": 15
+        },
+        {
+          "pdf_page": 96,
+          "printed_page": 93,
+          "matched_18char_segments": 11
+        }
+      ],
+      "origin_verified": false,
+      "origin_status": "본문 대응 후보 있음; HWP 자체 판본/원출처 미확인",
+      "retrieval_eligible": false,
+      "canonical_source": "official_pdf",
+      "distribution": "local_only_pending_review",
+      "duplicate_of": null
+    },
+    {
+      "path": "docs/knowledge_base/cultivation/일반토마토.hwp",
+      "sha256": "b8d94f8ec0ce62c38d90c876fb5320c58fb04dd5b7f13e9e1563b8f155d036e8",
+      "bytes": 1021440,
+      "type": "user_hwp",
+      "status": "extracted_partial_layout",
+      "paragraphs": 295,
+      "tables": 0,
+      "metadata": {
+        "PIDSI_TITLE": "일반토마토",
+        "PIDSI_SUBJECT": "",
+        "PIDSI_AUTHOR": "user",
+        "HWPPIDSI_DATE_STR": "2014년 8월 18일 월요일 오후 3:50:58",
+        "PIDSI_KEYWORDS": "",
+        "PIDSI_COMMENTS": "",
+        "PIDSI_LASTAUTHOR": "user",
+        "PIDSI_REVNUMBER": "8, 5, 8, 1518 WIN32LEWindows_7",
+        "PIDSI_CREATE_DTM": "2014-08-18 06:50:58.905000",
+        "PIDSI_LASTSAVE_DTM": "2016-08-16 01:18:20.688000",
+        "PIDSI_LASTPRINTED": "1601-01-01 00:00:00",
+        "PIDSI_PAGECOUNT": "0",
+        "HWPPIDSI_PARACOUNT": "0",
+        "PID_DICTIONARY": null
+      },
+      "image_objects": 11,
+      "missing": "이미지 내 글자/OCR·수식·표 병합/쪽 배치 미검증; HWP 인쇄 쪽번호 복원하지 않음",
+      "body_sha256": "9dc80ef28b6e31054ed2869d322fe641dcab78eba239c2a9f9e6ec848c964f75",
+      "pdf_overlap_candidates": [
+        {
+          "pdf_page": 71,
+          "printed_page": 68,
+          "matched_18char_segments": 22
+        },
+        {
+          "pdf_page": 72,
+          "printed_page": 69,
+          "matched_18char_segments": 7
+        },
+        {
+          "pdf_page": 73,
+          "printed_page": 70,
+          "matched_18char_segments": 25
+        },
+        {
+          "pdf_page": 75,
+          "printed_page": 72,
+          "matched_18char_segments": 13
+        },
+        {
+          "pdf_page": 76,
+          "printed_page": 73,
+          "matched_18char_segments": 35
+        },
+        {
+          "pdf_page": 77,
+          "printed_page": 74,
+          "matched_18char_segments": 25
+        },
+        {
+          "pdf_page": 78,
+          "printed_page": 75,
+          "matched_18char_segments": 10
+        },
+        {
+          "pdf_page": 79,
+          "printed_page": 76,
+          "matched_18char_segments": 40
+        },
+        {
+          "pdf_page": 80,
+          "printed_page": 77,
+          "matched_18char_segments": 13
+        },
+        {
+          "pdf_page": 81,
+          "printed_page": 78,
+          "matched_18char_segments": 32
+        },
+        {
+          "pdf_page": 82,
+          "printed_page": 79,
+          "matched_18char_segments": 29
+        },
+        {
+          "pdf_page": 83,
+          "printed_page": 80,
+          "matched_18char_segments": 19
+        },
+        {
+          "pdf_page": 84,
+          "printed_page": 81,
+          "matched_18char_segments": 17
+        },
+        {
+          "pdf_page": 90,
+          "printed_page": 87,
+          "matched_18char_segments": 4
+        },
+        {
+          "pdf_page": 91,
+          "printed_page": 88,
+          "matched_18char_segments": 2
+        },
+        {
+          "pdf_page": 93,
+          "printed_page": 90,
+          "matched_18char_segments": 26
+        },
+        {
+          "pdf_page": 94,
+          "printed_page": 91,
+          "matched_18char_segments": 15
+        },
+        {
+          "pdf_page": 96,
+          "printed_page": 93,
+          "matched_18char_segments": 11
+        }
+      ],
+      "origin_verified": false,
+      "origin_status": "본문 대응 후보 있음; HWP 자체 판본/원출처 미확인",
+      "retrieval_eligible": false,
+      "canonical_source": "official_pdf",
+      "distribution": "local_only_pending_review",
+      "duplicate_of": "docs/knowledge_base/cultivation/일반토마토 재배.hwp"
+    },
+    {
+      "path": "docs/knowledge_base/cultivation/환경에 대한 적응성.hwp",
+      "sha256": "f51347a5fef1ece3be8a8e3fc124f85c97525f130bebf4453c19aa722b3552eb",
+      "bytes": 16384,
+      "type": "user_hwp",
+      "status": "extracted_partial_layout",
+      "paragraphs": 59,
+      "tables": 0,
+      "metadata": {
+        "PIDSI_TITLE": "환경에 대한 적응성",
+        "PIDSI_SUBJECT": "",
+        "PIDSI_AUTHOR": "user",
+        "HWPPIDSI_DATE_STR": "2014년 8월 18일 월요일 오후 3:47:32",
+        "PIDSI_KEYWORDS": "",
+        "PIDSI_COMMENTS": "",
+        "PIDSI_LASTAUTHOR": "user",
+        "PIDSI_REVNUMBER": "8, 5, 8, 1546 WIN32LEWindows_7",
+        "PIDSI_CREATE_DTM": "2014-08-18 06:47:32.329000",
+        "PIDSI_LASTSAVE_DTM": "2017-06-25 02:55:22.715000",
+        "PIDSI_LASTPRINTED": "1601-01-01 00:00:00",
+        "PIDSI_PAGECOUNT": "0",
+        "HWPPIDSI_PARACOUNT": "0",
+        "PID_DICTIONARY": null
+      },
+      "image_objects": 0,
+      "missing": "이미지 내 글자/OCR·수식·표 병합/쪽 배치 미검증; HWP 인쇄 쪽번호 복원하지 않음",
+      "body_sha256": "a54bd3de478865093cc2dfbc8ec495bc03a7c506cb0dda04122bb1695b656af0",
+      "pdf_overlap_candidates": [
+        {
+          "pdf_page": 41,
+          "printed_page": 38,
+          "matched_18char_segments": 11
+        },
+        {
+          "pdf_page": 42,
+          "printed_page": 39,
+          "matched_18char_segments": 33
+        },
+        {
+          "pdf_page": 43,
+          "printed_page": 40,
+          "matched_18char_segments": 12
+        }
+      ],
+      "origin_verified": false,
+      "origin_status": "본문 대응 후보 있음; HWP 자체 판본/원출처 미확인",
+      "retrieval_eligible": false,
+      "canonical_source": "official_pdf",
+      "distribution": "local_only_pending_review",
+      "duplicate_of": null
+    },
+    {
+      "path": "docs/knowledge_base/team_documents/온실토마토_주요_병과_장해.hwpx",
+      "sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "bytes": 165163,
+      "type": "team_compilation",
+      "status": "xml_extracted",
+      "origin_verified": false,
+      "retrieval_eligible": false,
+      "classification": "조원 정리/개별 사례/임의 임계값 혼재; 공식 원문과 같은 주제라는 사실만으로 수치 검증되지 않음",
+      "distribution": "local_only_pending_review"
+    },
+    {
+      "path": "docs/knowledge_base/team_documents/토마토_생육장해_위험_정리_급배액포함 (1).hwpx",
+      "sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "bytes": 738652,
+      "type": "team_compilation",
+      "status": "xml_extracted",
+      "origin_verified": false,
+      "retrieval_eligible": false,
+      "classification": "조원 정리/개별 사례/임의 임계값 혼재; 공식 원문과 같은 주제라는 사실만으로 수치 검증되지 않음",
+      "distribution": "local_only_pending_review"
+    }
+  ],
+  "official_pdf_sha256": "70a46a767fd4cadd2b5b3a9470bb0b6cb4677742e7dfea2c0ef7d6b023ff1c7f",
+  "canonical_chunks": 342,
+  "all_chapters_preserved": true,
+  "extraction_not_full_verification": true,
+  "redistribution_allowed": false,
+  "exclusions": [
+    "HWP 중복·PDF 중복은 검색 단위에서 제외",
+    "2020 농약등록/투약 정보는 점검/검색 활용 제외",
+    "CO2 mg/L와 ppm 동일시 문구의 수치 검증 보류",
+    "조원 탐색 임계값은 실행 규칙 아님"
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "schema_version": "1.0",
+  "model_id": "growth_diagnosis",
+  "model_version": "0.1.0-research",
+  "variant": "original_condition_centering",
+  "owner": "민성",
+  "algorithm": "RandomForestClassifier + fixed reference centering + median imputer",
+  "status": "research_only",
+  "created_at": "2026-12-19T02:42:50.933213+00:00",
+  "generator": "scripts/build_model_artifacts.py",
+  "service_use_allowed": false,
+  "technical_load_ready": true,
+  "status_vocabulary": [
+    "research_only",
+    "validation_pending",
+    "integration_ready"
+  ],
+  "provenance": {
+    "original_notebook": "notebooks/team_models/토마토_통합진단.ipynb",
+    "revised_notebook": "notebooks/model_integration/03_proxy_classification_review.ipynb",
+    "data_source": "사용자 제공 농촌진흥청 생산성향상모델 완숙토마토 비닐 온실 CSV 전사본",
+    "data_source_url": "https://adp.rda.go.kr/portal/pub/idc/tomatoModel.do",
+    "files": [
+      {
+        "path": "notebooks/team_models/토마토_통합진단.ipynb",
+        "sha256": "1f4e94c60cbc9c9fbf3f7e7080a2df989a670a77a3c62515490d13957a4f043c"
+      },
+      {
+        "path": "notebooks/model_integration/03_proxy_classification_review.ipynb",
+        "sha256": "09a612134ef2bf8c29c3060a6b24302cddff2ea531cbe82d21d9e2a6a2c2cbfc"
+      },
+      {
+        "path": "data/완숙토마토-생육중기(9~10월)_생산성향상모델.CSV",
+        "sha256": "28a1c2dcbf8743a5a13e7d6f684c7e81bf0b5b256086e4cf983b921d7afec5bd"
+      },
+      {
+        "path": "data/완숙토마토-생육중기(11~12월)_생산성향상모델.CSV",
+        "sha256": "c5da9a6d73ff7f04361f4a5517bb4b46f4b3a2a787f5aa2979986a764ce32186"
+      },
+      {
+        "path": "data/완숙토마토-생육중기(1~2월)_생산성향상모델.CSV",
+        "sha256": "b0f1a1111538804ddff0424d02ba8ba483103b61569cb96fc9d9a40f7c41c436"
+      },
+      {
+        "path": "data/완숙토마토-생육중기(3~6월)_생산성향상모델.CSV",
+        "sha256": "8c20a83ae53207fa3a88013cf1612739cf0cae7fb437070806dcfff5cc02f268"
+      },
+      {
+        "path": "data/완숙토마토-생육말기(7~8월)_생산성향상모델.CSV",
+        "sha256": "5dc1c31a4e0816cb5d3623010df4141fc358715f83edece32a759a5877d4249e"
+      },
+      {
+        "path": "src/benchmark.py",
+        "sha256": "60daae5b778c259a122074960dad079482f34c0bf0cef6e6f48518eda304376d"
+      },
+      {
+        "path": "src/team_model_audit.py",
+        "sha256": "deb4d352984c5ef9f280120f4027ab2c4c68cc8f4e86814afe0393c58655171a"
+      },
+      {
+        "path": "src/artifacts/build.py",
+        "sha256": "b5873eeeda991023aecdec00cd569e165b3a501dafe0b3905920a6188c20c8f6"
+      },
+      {
+        "path": "src/artifacts/runtime.py",
+        "sha256": "fa8622cc5652d7bddd325b01c6a59ff7021289a75aa646d6e71a798451fc6004"
+      },
+      {
+        "path": "scripts/build_model_artifacts.py",
+        "sha256": "c5dc2d9e71a05c6d61b3c30c463b226bb45b331730554e4718f097deaa7dbf94"
+      },
+      {
+        "path": "requirements.txt",
+        "sha256": "7d82c227a03a2c16616deb242988ef6c1245538e0f4f0f0ad72365cdf21bcc1a"
+      },
+      {
+        "path": "requirements-model-review.txt",
+        "sha256": "1837745e485045fe1f1026cd6ffb6746906430c3a190274ae88b9de8cd0e8fce"
+      },
+      {
+        "path": "requirements-model-storage.txt",
+        "sha256": "f079881d6683145f7c9d4e561a72106ed1ecbbf967798c8837e0f2777cfaf115"
+      }
+    ]
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Windows",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "3.0.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "joblib": "1.6.0"
+    }
+  },
+  "data": {
+    "training_file": "growth_diagnosis/training_reference.csv",
+    "training_data_sha256": "8b0f3396ff4d6751f1ae09a937b813bf17afc9839d98f3af5b4e0b0fbf170a84",
+    "rows": 120,
+    "cells": 43,
+    "observation_unit": "benchmark_summary_row",
+    "independent_farm_observations": false,
+    "stage_ids": [
+      "late_07_08",
+      "mid_01_02",
+      "mid_03_06",
+      "mid_09_10",
+      "mid_11_12"
+    ]
+  },
+  "input_schema": [
+    {
+      "order": 1,
+      "name": "growth_length",
+      "original_name": "생장길이",
+      "dtype": "float64",
+      "unit": "cm",
+      "definition": "개요: 1주 생장점 증가 길이; 기준표 집계 기간 미확인",
+      "required_column": true,
+      "nullable": true
+    },
+    {
+      "order": 2,
+      "name": "stem_diameter",
+      "original_name": "줄기굵기",
+      "dtype": "float64",
+      "unit": "mm",
+      "definition": "개요: 개화화방 아래 약 2cm; 기준표 집계 미확인",
+      "required_column": true,
+      "nullable": true
+    },
+    {
+      "order": 3,
+      "name": "inflorescence_height",
+      "original_name": "화방높이",
+      "dtype": "float64",
+      "unit": "cm",
+      "definition": "개요: 개화화방~생장점; 기준표 집계 미확인",
+      "required_column": true,
+      "nullable": true
+    },
+    {
+      "order": 4,
+      "name": "daily_temperature",
+      "original_name": "일일 평균온도",
+      "dtype": "float64",
+      "unit": "°C",
+      "definition": "평균의 관측 기간·시간 경계 미확인",
+      "required_column": true,
+      "nullable": true
+    },
+    {
+      "order": 5,
+      "name": "day_temperature",
+      "original_name": "주간 평균온도",
+      "dtype": "float64",
+      "unit": "°C",
+      "definition": "낮 시간대 정의 및 집계 기간 미확인",
+      "required_column": true,
+      "nullable": true
+    },
+    {
+      "order": 6,
+      "name": "night_temperature",
+      "original_name": "야간 평균온도",
+      "dtype": "float64",
+      "unit": "°C",
+      "definition": "밤 시간대 정의 및 집계 기간 미확인",
+      "required_column": true,
+      "nullable": true
+    },
+    {
+      "order": 7,
+      "name": "dawn_temperature",
+      "original_name": "새벽 온도",
+      "dtype": "float64",
+      "unit": "°C",
+      "definition": "새벽 시간대·집계 기간 미확인",
+      "required_column": true,
+      "nullable": true
+    },
+    {
+      "order": 8,
+      "name": "day_humidity",
+      "original_name": "주간 평균습도",
+      "dtype": "float64",
+      "unit": "%",
+      "definition": "낮 시간대 정의 및 집계 기간 미확인",
+      "required_column": true,
+      "nullable": true
+    },
+    {
+      "order": 9,
+      "name": "co2",
+      "original_name": "잔존CO2",
+      "dtype": "float64",
+      "unit": "ppm",
+      "definition": "잔존 의미·측정 시각·집계 기간 미확인",
+      "required_column": true,
+      "nullable": true
+    },
+    {
+      "order": 10,
+      "name": "irrigation_count",
+      "original_name": "급액횟수",
+      "dtype": "float64",
+      "unit": "회",
+      "definition": "횟수 집계 기간 미확인",
+      "required_column": true,
+      "nullable": true
+    },
+    {
+      "order": 11,
+      "name": "irrigation_ec",
+      "original_name": "급액 EC",
+      "dtype": "float64",
+      "unit": "dS/m",
+      "definition": "측정 위치·집계 기간 미확인",
+      "required_column": true,
+      "nullable": true
+    },
+    {
+      "order": 12,
+      "name": "irrigation_ph",
+      "original_name": "급액 pH",
+      "dtype": "float64",
+      "unit": "무차원",
+      "definition": "원 단위 공란; 측정 위치·집계 기간 미확인",
+      "required_column": true,
+      "nullable": true
+    },
+    {
+      "order": 13,
+      "name": "irrigation_per_event",
+      "original_name": "1회 급액량",
+      "dtype": "float64",
+      "unit": "cc/day (원문)",
+      "definition": "명칭과 단위 불일치: cc/회로 변경 금지; 주당·면적당 기준 미확인",
+      "required_column": true,
+      "nullable": true
+    },
+    {
+      "order": 14,
+      "name": "irrigation_daily",
+      "original_name": "1일 급액량",
+      "dtype": "float64",
+      "unit": "cc/day (원문)",
+      "definition": "주당·면적당 기준 및 집계 기간 미확인",
+      "required_column": true,
+      "nullable": true
+    }
+  ],
+  "output": {
+    "kind": "lower_yield_rank_proxy_classifier",
+    "unit": null,
+    "farm_inference": false,
+    "classes": {
+      "0": "동일 조건 내 생산량 최하위가 아닌 기준 행",
+      "1": "동일 조건 내 생산량 최하위 기준 행"
+    },
+    "probability": "학습한 생산량 순위 대리 클래스 1의 RF 확률. 현장 생육 이상 확률/보정 확률 아님"
+  },
+  "limitations": [
+    "조건별 기준표 요약 행이며 독립적인 농가 관측 표본이 아님",
+    "생산량 kg/3.3m²의 집계 기간 미확인",
+    "급액량의 주당/면적당 대상과 집계 기준 미확인, 1회 급액량 명칭/단위 불일치",
+    "추가 원본 Excel·농가 파일·현장 라벨 미확보",
+    "저장/로딩 내부 일치 검증은 실제 농가 성능 평가가 아님",
+    "검증 행을 포함한 원 조건 중심화와 추론의 불일치",
+    "고정 시기 평균은 표현이 다른 추가 민감도 실험; 두 방식 중 운영용을 선택하지 않음",
+    "규칙 판정/병장해 위험/처방을 RF 출력과 혼합하지 않음"
+  ],
+  "unknowns": [
+    "생산량 집계 기간",
+    "급액량 측정 대상/집계",
+    "원 Excel과의 전수 동일성",
+    "실제 농가 외부 성능",
+    "실제 정상/부진 라벨",
+    "운영 중심화 방식 및 유효 참조 선정 계약",
+    "중앙값 대체 허용 결측 패턴/최소 입력",
+    "시계열 기록·임계치 근거"
+  ],
+  "files": [
+    {
+      "path": "growth_diagnosis/original_condition_centering/model.joblib",
+      "sha256": "331a951b2e086795e7e4b5bd656a5eabfeffcc39d4a086bba1e04c66ce62122c",
+      "model_id": "growth_diagnosis",
+      "variant": "original_condition_centering",
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "growth_diagnosis/original_condition_centering/reference_means.csv",
+      "sha256": "c53a797f8679b38b248040593acca1a1d6603d7b3060a1c3e7a38604c10ec013",
+      "model_id": "growth_diagnosis",
+      "variant": "original_condition_centering",
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "growth_diagnosis/original_condition_centering/global_mean.json",
+      "sha256": "d9e42daa91ae025e787e1f4bd462ac762cde09fd6b14a3d5457662e9ee66cb32",
+      "model_id": "growth_diagnosis",
+      "variant": "original_condition_centering",
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "growth_diagnosis/original_condition_centering/imputer_statistics.json",
+      "sha256": "6c2b861c70936a3af909826cff6547051e0949bba32ff63f0aa9bae0a777b208",
+      "model_id": "growth_diagnosis",
+      "variant": "original_condition_centering",
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    }
+  ],
+  "required_context": [
+    {
+      "name": "condition_id",
+      "dtype": "string",
+      "required": true,
+      "rule": "저장된 참조 키를 명시. 기준 후보 자동 선택/월 추정/최근접 없음"
+    }
+  ],
+  "preprocessing": {
+    "reference": "reference_means.csv",
+    "missing": "열은 필수; 개별 수치 결측은 학습 중앙값으로 대체",
+    "imputer": "imputer_statistics.json",
+    "scaling": "none",
+    "unseen_reference": "거부; 서비스 미지원/초기 미지원",
+    "operational_default": null
+  },
+  "label_definition": {
+    "target": "생산량 순위 대리 라벨",
+    "rank": "within condition yield rank descending, method=average",
+    "positive": "rank == condition row count",
+    "negative": "other ranks",
+    "filter": "condition rows >= 2",
+    "real_growth_abnormality_labels": false
+  },
+  "validation": {
+    "roundtrip": {
+      "passed": true,
+      "reference_rows": 120,
+      "prediction_max_absolute_error": 0.0,
+      "probability_max_absolute_error": 0.0,
+      "tolerance": 1e-12,
+      "purpose": "연구용 저장/로딩 내부 일치. 실제 농가 성능 평가 아님"
+    },
+    "single_row_batch_invariant": true,
+    "evaluation_file": "../evaluation.json",
+    "evaluation_key": "original_cohort_centering",
+    "metrics": {
+      "accuracy": 0.8333333333333334,
+      "recall": 0.7906976744186046,
+      "precision": 0.7555555555555555,
+      "f1": 0.7727272727272727,
+      "confusion_matrix": [
+        [
+          66,
+          11
+        ],
+        [
+          9,
+          34
+        ]
+      ],
+      "folds": [
+        {
+          "fold": 0,
+          "train_rows": 95,
+          "test_rows": 25,
+          "overlapping_cells": 0
+        },
+        {
+          "fold": 1,
+          "train_rows": 95,
+          "test_rows": 25,
+          "overlapping_cells": 0
+        },
+        {
+          "fold": 2,
+          "train_rows": 97,
+          "test_rows": 23,
+          "overlapping_cells": 0
+        },
+        {
+          "fold": 3,
+          "train_rows": 97,
+          "test_rows": 23,
+          "overlapping_cells": 0
+        },
+        {
+          "fold": 4,
+          "train_rows": 96,
+          "test_rows": 24,
+          "overlapping_cells": 0
+        }
+      ]
+    },
+    "scope": "CSV 재구성 대리 라벨 실험. 현장 생육 이상 성능 아님"
+  },
+  "auxiliary_reference_stats": "../stage_growth_reference_stats.csv (통계만 저장, 진단 규칙 미활성화)",
+  "inference_difference_from_cv": "저장된 기준표 조건 평균만 사용. 원 검증의 보류 행 포함 문제는 그대로 한계로 기록",
+  "metadata_revision": "new_team_data_v1",
+  "review_context": "reviews/new_team_data_v1.json",
+  "review_context_sha256": "65c557715797b5d8895fd067330dd7fd2b0748f06049ac353ed3d0a89e9bce80",
+  "supplement_updated_by": "scripts/review_new_team_data.py"
+}

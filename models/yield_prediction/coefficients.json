@@ -1,0 +1,30 @@
+{
+  "intercept": -0.04959728269035546,
+  "feature_order": [
+    "irrigation_daily",
+    "stem_diameter",
+    "inflorescence_height"
+  ],
+  "coefficients": [
+    {
+      "variable": "irrigation_daily",
+      "coefficient": 0.0017604571896590302,
+      "input_unit": "cc/day (원문)",
+      "coefficient_unit": "target unit per input unit"
+    },
+    {
+      "variable": "stem_diameter",
+      "coefficient": -0.15141326124937432,
+      "input_unit": "mm",
+      "coefficient_unit": "target unit per input unit"
+    },
+    {
+      "variable": "inflorescence_height",
+      "coefficient": 0.09719767817639116,
+      "input_unit": "cm",
+      "coefficient_unit": "target unit per input unit"
+    }
+  ],
+  "equation": "target = intercept + sum(coefficient_i * input_i)",
+  "postprocessing": "none; no clipping"
+}

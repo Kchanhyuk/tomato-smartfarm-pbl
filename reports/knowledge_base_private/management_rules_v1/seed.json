@@ -1,0 +1,384 @@
+{
+  "schema_version": "1.0",
+  "edition": "2020-12-18 개정9판1쇄",
+  "items": [
+    {
+      "id": "air_humidity",
+      "field": "humidity",
+      "topic": "일반 공기습도 참고 범위",
+      "pages": [
+        42
+      ],
+      "anchors": [
+        "65∼80%"
+      ],
+      "variables": [
+        "day_humidity"
+      ],
+      "bounds": [
+        65,
+        80
+      ],
+      "unit": "%",
+      "role": "general_reference",
+      "conditions": {},
+      "scope": "토마토 일반 공기습도. 주간 평균과 대조하되 야간·지속 시간·잎 물기를 보증하지 않음.",
+      "limitations": "범위 내라도 결로/증상 관찰이 있으면 유지 판단을 다시 검토. 기준표와 차이가 난다는 이유만으로 가습 권고하지 않음."
+    },
+    {
+      "id": "day_temperature",
+      "field": "temperature",
+      "topic": "일반 낮 온도 참고",
+      "pages": [
+        41
+      ],
+      "anchors": [
+        "21∼29.5℃"
+      ],
+      "variables": [
+        "day_temperature"
+      ],
+      "bounds": [
+        21,
+        29.5
+      ],
+      "unit": "°C",
+      "role": "general_reference",
+      "conditions": {},
+      "scope": "토마토 생장·발달·착과의 일반 낮 온도. 주간 평균은 일부 요약이며 시간별 극값/잎 온도와 다름.",
+      "limitations": "오전/오후 변온 목표를 전체 주간 평균의 설정값으로 혼용하지 않음."
+    },
+    {
+      "id": "night_temperature",
+      "field": "temperature",
+      "topic": "일반 밤 온도 참고",
+      "pages": [
+        41
+      ],
+      "anchors": [
+        "15.5∼21℃"
+      ],
+      "variables": [
+        "night_temperature"
+      ],
+      "bounds": [
+        15.5,
+        21
+      ],
+      "unit": "°C",
+      "role": "general_reference",
+      "conditions": {},
+      "scope": "토마토 일반 밤 온도. 야간 평균은 한 시점 최저온도가 아님.",
+      "limitations": "품종·작형·생육 단계에 따른 변온 관리와 별개이며 새벽 온도에 같은 범위를 자동 적용하지 않음."
+    },
+    {
+      "id": "wet_ventilation",
+      "field": "humidity",
+      "topic": "저온·다습 예방과 온도·환기 관리",
+      "pages": [
+        285,
+        286
+      ],
+      "anchors": [
+        "습도가 높을 때",
+        "온도관리와 환기에"
+      ],
+      "variables": [
+        "day_humidity",
+        "night_temperature"
+      ],
+      "bounds": null,
+      "unit": null,
+      "role": "conditional_method",
+      "conditions": {
+        "condensation": "yes",
+        "ventilation_safe": true
+      },
+      "scope": "시설 토마토 병해 예방 관리 원리. 결로 관찰 및 외기 조건·장치 안전 확인 후 검토.",
+      "limitations": "잿빛곰팡이병 발생을 판정하지 않음. 관수량 감량·약제 정보는 채택하지 않음."
+    },
+    {
+      "id": "soil_temperature",
+      "field": "temperature",
+      "topic": "일반토마토 토양재배 온도관리",
+      "pages": [
+        77
+      ],
+      "anchors": [
+        "억제재배 시에는",
+        "일시 차광"
+      ],
+      "variables": [
+        "day_temperature",
+        "night_temperature"
+      ],
+      "bounds": null,
+      "unit": "°C",
+      "role": "conditional_method",
+      "conditions": {
+        "cultivation": "soil",
+        "season": "hot_retarding",
+        "light": "excessive"
+      },
+      "scope": "일반토마토 토양 억제재배의 고온·강광 조건에서 일시 차광 검토.",
+      "limitations": "오후 시간대 지침이며 주간 평균 하나로 차광률·목표온도를 산출하지 않음. 방울토마토 p.88 지침 제외."
+    },
+    {
+      "id": "winter_light",
+      "field": "co2",
+      "topic": "개화·착과기 수광 확보",
+      "pages": [
+        179
+      ],
+      "anchors": [
+        "보온피복재의 조기제거",
+        "외피복재의 세척"
+      ],
+      "variables": [
+        "co2",
+        "inflorescence_height"
+      ],
+      "bounds": null,
+      "unit": null,
+      "role": "conditional_method",
+      "conditions": {
+        "phase": "flower_fruit",
+        "light": "insufficient"
+      },
+      "scope": "토마토 개화·착과기의 광 부족 관찰. 보온 손실/작업 안전을 확인하고 피복물 개폐·세척 및 노화엽 관리를 검토.",
+      "limitations": "CO₂ 농도 증시 지침이 아님. 일사량을 룩스로 임의 환산하지 않음. 적엽 개수·수광 목표를 생성하지 않음."
+    },
+    {
+      "id": "co2_qualitative",
+      "field": "co2",
+      "topic": "광 조건과 CO₂ 검토의 구분",
+      "pages": [
+        42
+      ],
+      "anchors": [
+        "광 강도가 높을 경우"
+      ],
+      "variables": [
+        "co2"
+      ],
+      "bounds": null,
+      "unit": null,
+      "role": "numeric_withheld",
+      "conditions": {},
+      "scope": "광 조건을 함께 고려해야 함을 참고. CO₂ 질량농도/체적비 혼용 부분의 수치는 채택하지 않음.",
+      "limitations": "CO₂ 자동제어·증시량·독성/질병 임계값을 산출하지 않음."
+    },
+    {
+      "id": "growth_balance",
+      "field": "growth",
+      "topic": "영양·생식생장 균형과 착과",
+      "pages": [
+        180
+      ],
+      "anchors": [
+        "영양생장으로 치우치게 되면",
+        "토양분석을 한 후"
+      ],
+      "variables": [
+        "growth_length",
+        "stem_diameter",
+        "inflorescence_height"
+      ],
+      "bounds": null,
+      "unit": null,
+      "role": "conditional_method",
+      "conditions": {
+        "cultivation": "soil",
+        "phase": "flower_fruit",
+        "growth_balance": "vegetative_excess"
+      },
+      "scope": "일반토마토의 과번무 현장 관찰 및 개화·착과 단계 확인 후 토양분석 기반 시비 시기와 측지·유인·적엽 관리 검토.",
+      "limitations": "기준 편차/줄기굵기만으로 과번무를 판정하지 않음. 방울토마토 전용 후속 문단/착과제·비료량 처방 제외."
+    },
+    {
+      "id": "hydro_ec_early",
+      "field": "irrigation",
+      "topic": "수경 생육 초기 EC 참고",
+      "pages": [
+        170,
+        171
+      ],
+      "anchors": [
+        "품종, 생육단계, 계절",
+        "생육 초기에 EC 1.0∼2.0dS/m"
+      ],
+      "variables": [
+        "irrigation_ec"
+      ],
+      "bounds": [
+        1.0,
+        2.0
+      ],
+      "unit": "dS/m",
+      "role": "stage_reference",
+      "conditions": {
+        "cultivation": "hydro",
+        "phase": "early",
+        "nutrient_profile_confirmed": true
+      },
+      "scope": "수경 토마토 생육 초기 국내 일반 설명. 배지·품종·원수/급배액 자료가 해당 설명과 맞는지 현장 확인한 경우에만 참고.",
+      "limitations": "월별 기준표 생육 시기를 초기로 자동 번역하지 않음. 유럽 품종 암면 3.0 지침과 혼합하지 않음."
+    },
+    {
+      "id": "hydro_ec_peak",
+      "field": "irrigation",
+      "topic": "수경 생육 최성기 EC 참고",
+      "pages": [
+        170,
+        171
+      ],
+      "anchors": [
+        "품종, 생육단계, 계절",
+        "생육 최성기 EC 2.0∼2.5dS/m"
+      ],
+      "variables": [
+        "irrigation_ec"
+      ],
+      "bounds": [
+        2.0,
+        2.5
+      ],
+      "unit": "dS/m",
+      "role": "stage_reference",
+      "conditions": {
+        "cultivation": "hydro",
+        "phase": "peak",
+        "nutrient_profile_confirmed": true
+      },
+      "scope": "수경 토마토 생육 최성기 국내 일반 설명. 품종·배지·원수/급배액 자료 확인 후 참고.",
+      "limitations": "농가 공통 최적 설정값이나 모델 학습 범위가 아님. 생육 말기 단일2.0을 임의 허용범위로 확장하지 않음."
+    },
+    {
+      "id": "hydro_ec_conditions",
+      "field": "irrigation",
+      "topic": "생육·배지·계절별 양액 관리",
+      "pages": [
+        159
+      ],
+      "anchors": [
+        "생육단계나 환경조건에 따라 다르다",
+        "유기배지는"
+      ],
+      "variables": [
+        "irrigation_ec",
+        "growth_length"
+      ],
+      "bounds": null,
+      "unit": "dS/m",
+      "role": "qualitative",
+      "conditions": {
+        "cultivation": "hydro"
+      },
+      "scope": "배양액 농도는 품종·단계·계절·순환 여부·배지에 따라 달라짐.",
+      "limitations": "이온 조성/비료량이나 EC 증감을 생육 측정값 하나로 확정하지 않음."
+    },
+    {
+      "id": "hydro_drainage",
+      "field": "irrigation",
+      "topic": "급배액과 배지수분에 맞춘 공급",
+      "pages": [
+        171,
+        172
+      ],
+      "anchors": [
+        "공급량과 배액량을 측정",
+        "수분센서, 배액량 센서"
+      ],
+      "variables": [
+        "irrigation_daily",
+        "irrigation_count",
+        "irrigation_ec"
+      ],
+      "bounds": null,
+      "unit": null,
+      "role": "conditional_method",
+      "conditions": {
+        "cultivation": "hydro",
+        "nutrient_profile_confirmed": true
+      },
+      "scope": "수경 배지 재배는 공급·배액·배지수분·일사를 함께 살펴 공급 분할/시기를 검토.",
+      "limitations": "월별 L/주 표/20∼30%를 현재 급액량 단위로 환산하지 않음. 순환식/비순환식과 원자료 분모가 다르면 수치 적용 금지."
+    },
+    {
+      "id": "ph_scope",
+      "field": "irrigation",
+      "topic": "배양액 pH의 적용 범위",
+      "pages": [
+        160
+      ],
+      "anchors": [
+        "pH 5.5∼6.5"
+      ],
+      "variables": [
+        "irrigation_ph"
+      ],
+      "bounds": [
+        5.5,
+        6.5
+      ],
+      "unit": "무차원",
+      "role": "reference_only",
+      "conditions": {
+        "cultivation": "hydro"
+      },
+      "scope": "대부분 작물의 일반 배양액·근권 양분 흡수 설명. 공급 pH와 근권/배액 pH는 구분.",
+      "limitations": "현재 공급 pH의 직접 목표/위험 범위로 적용하지 않고 산·알칼리 투입 지침을 생성하지 않음."
+    },
+    {
+      "id": "soil_water_stage",
+      "field": "irrigation",
+      "topic": "토양재배 단계별 수분 균형",
+      "pages": [
+        79
+      ],
+      "anchors": [
+        "제3화방 개화기까지",
+        "과번무 상태"
+      ],
+      "variables": [
+        "irrigation_daily",
+        "inflorescence_height"
+      ],
+      "bounds": null,
+      "unit": null,
+      "role": "qualitative",
+      "conditions": {
+        "cultivation": "soil"
+      },
+      "scope": "활착 후 개화/수확 단계의 물관리는 과번무·수분 억제·과실비대와 함께 검토.",
+      "limitations": "pF와kPa 병기 의심 수치 및 관수량/일수 처방 미채택. 억제재배와 일반 작형 관수 시간 지침을 혼합하지 않음."
+    },
+    {
+      "id": "water_calcium",
+      "field": "irrigation",
+      "topic": "과실비대기 수분변동과 생리장해 예방",
+      "pages": [
+        233
+      ],
+      "anchors": [
+        "급격한 건습의 변화",
+        "토양수분의 급격한 변화와 건조를 방지"
+      ],
+      "variables": [
+        "irrigation_daily",
+        "irrigation_ec",
+        "day_humidity"
+      ],
+      "bounds": null,
+      "unit": null,
+      "role": "conditional_method",
+      "conditions": {
+        "cultivation": "soil",
+        "phase": "fruit_fill",
+        "root_moisture": "dry"
+      },
+      "scope": "토양재배 과실비대기의 건조 현장 관찰. 수분의 급격한 변화가 없도록 관수 간격·분할을 검토.",
+      "limitations": "배꼽썩음과 발생을 판정하지 않음. 칼슘/농약/관수량 수치 처방 제외."
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "shared_topics": [
+    "잎곰팡이병",
+    "잿빛곰팡이병",
+    "배꼽썩음과",
+    "급배액"
+  ],
+  "paragraph_topic_matches": [
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[4]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[12]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold",
+        "rda2020_check_gray_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[16]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[18]",
+      "related_official_ids": [
+        "rda2020_check_gray_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[22]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[28]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[35]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[39]",
+      "related_official_ids": [
+        "rda2020_check_gray_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[61]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[92]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[102]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[134]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[141]",
+      "related_official_ids": [
+        "rda2020_check_gray_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[144]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[147]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[150]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[154]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447",
+      "locator": "Contents/section0.xml:paragraph[158]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[16]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold",
+        "rda2020_check_gray_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[19]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[34]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[50]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[56]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[74]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[80]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[94]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold",
+        "rda2020_check_gray_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[100]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold",
+        "rda2020_check_gray_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[108]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[111]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold",
+        "rda2020_check_gray_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[127]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold",
+        "rda2020_check_gray_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[130]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[133]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[142]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[143]",
+      "related_official_ids": [
+        "rda2020_check_ber"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[147]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    },
+    {
+      "team_source_sha256": "279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2",
+      "locator": "Contents/section0.xml:paragraph[156]",
+      "related_official_ids": [
+        "rda2020_check_leaf_mold"
+      ],
+      "verification": "주제 일치만 확인; 해당 조원 문장·수치·사례 자체의 원출처 검증 아님"
+    }
+  ],
+  "official_anchors": [
+    {
+      "knowledge_id": "rda2020_check_temperature",
+      "topic": "온도와 생육",
+      "pdf_page": 41,
+      "printed_page": 38,
+      "section": "환경에 대한 적응성"
+    },
+    {
+      "knowledge_id": "rda2020_check_humidity",
+      "topic": "공기 습도",
+      "pdf_page": 42,
+      "printed_page": 39,
+      "section": "환경에 대한 적응성"
+    },
+    {
+      "knowledge_id": "rda2020_check_light",
+      "topic": "광과 생육",
+      "pdf_page": 42,
+      "printed_page": 39,
+      "section": "환경에 대한 적응성"
+    },
+    {
+      "knowledge_id": "rda2020_check_growth",
+      "topic": "화아분화와 생육 관찰",
+      "pdf_page": 39,
+      "printed_page": 36,
+      "section": "생리적 특성"
+    },
+    {
+      "knowledge_id": "rda2020_check_fertigation",
+      "topic": "토양 관비와 염류",
+      "pdf_page": 113,
+      "printed_page": 110,
+      "section": "관비재배의 필요성"
+    },
+    {
+      "knowledge_id": "rda2020_check_water",
+      "topic": "수경 배양액과 원수",
+      "pdf_page": 151,
+      "printed_page": 148,
+      "section": "배양액 관리 기술"
+    },
+    {
+      "knowledge_id": "rda2020_check_substrate",
+      "topic": "배지와 공급·배액",
+      "pdf_page": 171,
+      "printed_page": 168,
+      "section": "토마토 수경재배 기술"
+    },
+    {
+      "knowledge_id": "rda2020_check_fruit",
+      "topic": "착과 관찰",
+      "pdf_page": 177,
+      "printed_page": 174,
+      "section": "토마토 착과관리"
+    },
+    {
+      "knowledge_id": "rda2020_check_ber",
+      "topic": "배꼽썩음과",
+      "pdf_page": 233,
+      "printed_page": 230,
+      "section": "생리장해"
+    },
+    {
+      "knowledge_id": "rda2020_check_disease",
+      "topic": "병 발생 조건과 관측",
+      "pdf_page": 281,
+      "printed_page": 278,
+      "section": "주요 병 발생생태와 방제"
+    },
+    {
+      "knowledge_id": "rda2020_check_leaf_mold",
+      "topic": "잎곰팡이병 참고",
+      "pdf_page": 282,
+      "printed_page": 279,
+      "section": "주요 병 발생생태와 방제"
+    },
+    {
+      "knowledge_id": "rda2020_check_gray_mold",
+      "topic": "잿빛곰팡이병 참고",
+      "pdf_page": 285,
+      "printed_page": 282,
+      "section": "주요 병 발생생태와 방제"
+    }
+  ],
+  "status": "관련 원리는 공식 원문 대조; 조원 개별 문장·수치 전체 검증/동일 출처 확인은 미완료",
+  "exclusions": [
+    "방울토마토 환경 사례를 완숙토마토 규칙으로 사용하지 않음",
+    "원 시계열 없는 사례 재현 미완료",
+    "급배액 비율/EC/지속시간/일사 등 임의 기준을 실행하지 않음",
+    "공기 습도와 실제 잎 물기를 동일시하지 않음"
+  ]
+}

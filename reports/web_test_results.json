@@ -1,0 +1,57 @@
+{
+  "suites": [
+    {
+      "suite": "benchmark",
+      "tests": 19,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "web",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "dashboard",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "visualization",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "input",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    }
+  ],
+  "protected_files_unchanged": true,
+  "protected_file_count": 54,
+  "packages": {
+    "streamlit": "1.68.0",
+    "pandas": "3.0.1",
+    "numpy": "2.3.5",
+    "matplotlib": "3.11.2",
+    "plotly": "6.9.0"
+  },
+  "local_server_health": "not_checked",
+  "colab_execution": "사용자 확인: 노트북 3개 전체 및 기존 19개 테스트 통과",
+  "live_browser_visual_test": "not_run: stage 4 PC/mobile layout and interaction remain unverified",
+  "actual_farm_validation": "not_run"
+}

@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "model_id": "yield_prediction",
+  "model_version": "0.1.0-research",
+  "variant": null,
+  "owner": "혜리",
+  "algorithm": "LinearRegression",
+  "status": "research_only",
+  "created_at": "2026-12-19T02:42:47.487081+00:00",
+  "generator": "scripts/build_model_artifacts.py",
+  "service_use_allowed": false,
+  "technical_load_ready": true,
+  "status_vocabulary": [
+    "research_only",
+    "validation_pending",
+    "integration_ready"
+  ],
+  "provenance": {
+    "original_notebook": "notebooks/team_models/데싸_수확량_예측모델.ipynb",
+    "revised_notebook": "notebooks/model_integration/02_yield_prediction_review.ipynb",
+    "data_source": "사용자 제공 농촌진흥청 생산성향상모델 완숙토마토 비닐 온실 CSV 전사본",
+    "data_source_url": "https://adp.rda.go.kr/portal/pub/idc/tomatoModel.do",
+    "files": [
+      {
+        "path": "notebooks/team_models/데싸_수확량_예측모델.ipynb",
+        "sha256": "5bcfc991014839b1a05dc2f7de0f067674acf565096e8b7228fe26cb47d6e50d"
+      },
+      {
+        "path": "notebooks/model_integration/02_yield_prediction_review.ipynb",
+        "sha256": "8f97c8dea576e9135cb2c12883625a95f6fac43148ce877388fb078bc2f90073"
+      },
+      {
+        "path": "data/완숙토마토-생육중기(9~10월)_생산성향상모델.CSV",
+        "sha256": "28a1c2dcbf8743a5a13e7d6f684c7e81bf0b5b256086e4cf983b921d7afec5bd"
+      },
+      {
+        "path": "data/완숙토마토-생육중기(11~12월)_생산성향상모델.CSV",
+        "sha256": "c5da9a6d73ff7f04361f4a5517bb4b46f4b3a2a787f5aa2979986a764ce32186"
+      },
+      {
+        "path": "data/완숙토마토-생육중기(1~2월)_생산성향상모델.CSV",
+        "sha256": "b0f1a1111538804ddff0424d02ba8ba483103b61569cb96fc9d9a40f7c41c436"
+      },
+      {
+        "path": "data/완숙토마토-생육중기(3~6월)_생산성향상모델.CSV",
+        "sha256": "8c20a83ae53207fa3a88013cf1612739cf0cae7fb437070806dcfff5cc02f268"
+      },
+      {
+        "path": "data/완숙토마토-생육말기(7~8월)_생산성향상모델.CSV",
+        "sha256": "5dc1c31a4e0816cb5d3623010df4141fc358715f83edece32a759a5877d4249e"
+      },
+      {
+        "path": "src/benchmark.py",
+        "sha256": "60daae5b778c259a122074960dad079482f34c0bf0cef6e6f48518eda304376d"
+      },
+      {
+        "path": "src/team_model_audit.py",
+        "sha256": "deb4d352984c5ef9f280120f4027ab2c4c68cc8f4e86814afe0393c58655171a"
+      },
+      {
+        "path": "src/artifacts/build.py",
+        "sha256": "b5873eeeda991023aecdec00cd569e165b3a501dafe0b3905920a6188c20c8f6"
+      },
+      {
+        "path": "src/artifacts/runtime.py",
+        "sha256": "fa8622cc5652d7bddd325b01c6a59ff7021289a75aa646d6e71a798451fc6004"
+      },
+      {
+        "path": "scripts/build_model_artifacts.py",
+        "sha256": "c5dc2d9e71a05c6d61b3c30c463b226bb45b331730554e4718f097deaa7dbf94"
+      },
+      {
+        "path": "requirements.txt",
+        "sha256": "7d82c227a03a2c16616deb242988ef6c1245538e0f4f0f0ad72365cdf21bcc1a"
+      },
+      {
+        "path": "requirements-model-review.txt",
+        "sha256": "1837745e485045fe1f1026cd6ffb6746906430c3a190274ae88b9de8cd0e8fce"
+      },
+      {
+        "path": "requirements-model-storage.txt",
+        "sha256": "f079881d6683145f7c9d4e561a72106ed1ecbbf967798c8837e0f2777cfaf115"
+      }
+    ]
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Windows",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "3.0.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "joblib": "1.6.0"
+    }
+  },
+  "data": {
+    "training_file": "yield_prediction/training_reference.csv",
+    "training_data_sha256": "b7d507bb9c085850677f5587d9bae4880fb6e9918e3e7b7bddb3f4557cf89bf3",
+    "rows": 124,
+    "cells": 48,
+    "observation_unit": "benchmark_summary_row",
+    "independent_farm_observations": false,
+    "stage_ids": [
+      "late_07_08",
+      "mid_01_02",
+      "mid_03_06",
+      "mid_09_10",
+      "mid_11_12"
+    ]
+  },
+  "input_schema": [
+    {
+      "order": 1,
+      "name": "irrigation_daily",
+      "original_name": "1일 급액량",
+      "dtype": "float64",
+      "unit": "cc/day (원문)",
+      "definition": "주당·면적당 기준 및 집계 기간 미확인",
+      "required_column": true,
+      "nullable": false
+    },
+    {
+      "order": 2,
+      "name": "stem_diameter",
+      "original_name": "줄기굵기",
+      "dtype": "float64",
+      "unit": "mm",
+      "definition": "개요: 개화화방 아래 약 2cm; 기준표 집계 미확인",
+      "required_column": true,
+      "nullable": false
+    },
+    {
+      "order": 3,
+      "name": "inflorescence_height",
+      "original_name": "화방높이",
+      "dtype": "float64",
+      "unit": "cm",
+      "definition": "개요: 개화화방~생장점; 기준표 집계 미확인",
+      "required_column": true,
+      "nullable": false
+    }
+  ],
+  "output": {
+    "kind": "benchmark_yield_regression",
+    "unit": "kg/3.3m²",
+    "aggregation_period": null,
+    "farm_inference": false,
+    "postprocessing": "none"
+  },
+  "limitations": [
+    "조건별 기준표 요약 행이며 독립적인 농가 관측 표본이 아님",
+    "생산량 kg/3.3m²의 집계 기간 미확인",
+    "급액량의 주당/면적당 대상과 집계 기준 미확인, 1회 급액량 명칭/단위 불일치",
+    "추가 원본 Excel·농가 파일·현장 라벨 미확보",
+    "저장/로딩 내부 일치 검증은 실제 농가 성능 평가가 아님"
+  ],
+  "unknowns": [
+    "생산량 집계 기간",
+    "급액량 측정 대상/집계",
+    "원 Excel과의 전수 동일성",
+    "실제 농가 외부 성능",
+    "problem 원자료/생성 코드",
+    "운영 목표 기간/면적·급액 대상",
+    "0 절단 채택 여부"
+  ],
+  "files": [
+    {
+      "path": "yield_prediction/training_reference.csv",
+      "sha256": "b7d507bb9c085850677f5587d9bae4880fb6e9918e3e7b7bddb3f4557cf89bf3",
+      "model_id": "yield_prediction",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "yield_prediction/model.joblib",
+      "sha256": "737b28b5d8370158ed6470e5f03e9c9460bb637dd5eb82624615fbc4b67d48f0",
+      "model_id": "yield_prediction",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "yield_prediction/coefficients.json",
+      "sha256": "37a5c8195695646155d7b0a25da21b05295f91a7dc336a14c01f82c816cc623a",
+      "model_id": "yield_prediction",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    },
+    {
+      "path": "yield_prediction/evaluation.json",
+      "sha256": "f536d0bd1c61291edbfbd42ba6c166d5460d4d943e88584247291788960e48ab",
+      "model_id": "yield_prediction",
+      "variant": null,
+      "model_version": "0.1.0-research",
+      "generator": "scripts/build_model_artifacts.py"
+    }
+  ],
+  "preprocessing": {
+    "steps": [
+      "공통 원 CSV 파서",
+      "초기 제외/완전사례 학습",
+      "명시된 열 순서·수치 검증",
+      "LinearRegression"
+    ],
+    "missing": "필수 3변수 결측은 추론 거부. 학습 완전사례 선택",
+    "scaling": "none",
+    "clipping": "none",
+    "physical_bounds": "측정값 단위/정의는 입력 전 확인. 학습 관측 범위는 적정 범위가 아님"
+  },
+  "observed_ranges": {
+    "irrigation_daily": {
+      "min": 403.0,
+      "max": 1779.0,
+      "unit": "cc/day (원문)"
+    },
+    "stem_diameter": {
+      "min": 4.9,
+      "max": 13.6,
+      "unit": "mm"
+    },
+    "inflorescence_height": {
+      "min": 7.4,
+      "max": 28.8,
+      "unit": "cm"
+    }
+  },
+  "validation": {
+    "roundtrip": {
+      "passed": true,
+      "reference_rows": 124,
+      "prediction_max_absolute_error": 0.0,
+      "probability_max_absolute_error": null,
+      "tolerance": 1e-12,
+      "purpose": "연구용 저장/로딩 내부 일치. 실제 농가 성능 평가 아님"
+    },
+    "original_feature_name_equivalence": true,
+    "evaluation_file": "evaluation.json",
+    "evaluation_scope": "기준표 행 무작위/조건 그룹/중첩 그룹. 실제 농가 성능 아님"
+  },
+  "metadata_revision": "new_team_data_v1",
+  "review_context": "reviews/new_team_data_v1.json",
+  "review_context_sha256": "65c557715797b5d8895fd067330dd7fd2b0748f06049ac353ed3d0a89e9bce80",
+  "supplement_updated_by": "scripts/review_new_team_data.py",
+  "new_team_data_review": {
+    "training_unchanged": true,
+    "weights_unchanged": true,
+    "received_notebook": "notebooks/team_models/데싸_수확량예측모델.ipynb",
+    "corrected_inference_protocol": "received_v2_units_review_v1",
+    "confirmed_header_unit_conversions": [
+      "생장길이 mm→cm",
+      "화방높이 mm→cm",
+      "줄기직경 mm 유지"
+    ],
+    "supply_mapping_confirmed": false,
+    "period_confirmed": false,
+    "storage_status": "research_only; no operational inference"
+  }
+}

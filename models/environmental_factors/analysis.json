@@ -1,0 +1,472 @@
+{
+  "external_coefficients": [
+    {
+      "term": "intercept",
+      "coefficient": 2.2814312642361187,
+      "standard_error": 0.25127306759112056,
+      "p_value": 4.48959422888845e-12,
+      "ci95_lower": 1.7764791298475013,
+      "ci95_upper": 2.786383398624736,
+      "ci_method": "cluster_t_G_minus_1_new_export_extension",
+      "ci_degrees_of_freedom": 49,
+      "one_sd": null,
+      "input_unit": "indicator",
+      "coefficient_unit": "kg/3.3m²"
+    },
+    {
+      "term": "solar_radiation_midpoint",
+      "coefficient": 0.10994358041038928,
+      "standard_error": 0.05392029004580072,
+      "p_value": 0.04686301915687226,
+      "ci95_lower": 0.0015867007555219331,
+      "ci95_upper": 0.2183004600652566,
+      "ci_method": "cluster_t_G_minus_1_new_export_extension",
+      "ci_degrees_of_freedom": 49,
+      "one_sd": 648.2969286033564,
+      "input_unit": "J/cm²/day",
+      "coefficient_unit": "kg/3.3m² per 1SD"
+    },
+    {
+      "term": "outside_temperature_midpoint",
+      "coefficient": -0.059489950500658625,
+      "standard_error": 0.046282583760020646,
+      "p_value": 0.2047073631782672,
+      "ci95_lower": -0.15249828473515598,
+      "ci95_upper": 0.03351838373383874,
+      "ci_method": "cluster_t_G_minus_1_new_export_extension",
+      "ci_degrees_of_freedom": 49,
+      "one_sd": 7.922995023583698,
+      "input_unit": "°C",
+      "coefficient_unit": "kg/3.3m² per 1SD"
+    },
+    {
+      "term": "stage:생육중기(11~12월)",
+      "coefficient": -0.23280629876804732,
+      "standard_error": 0.28727978626433565,
+      "p_value": 0.4216392581971181,
+      "ci95_lower": -0.8101166433726368,
+      "ci95_upper": 0.3445040458365422,
+      "ci_method": "cluster_t_G_minus_1_new_export_extension",
+      "ci_degrees_of_freedom": 49,
+      "one_sd": null,
+      "input_unit": "indicator",
+      "coefficient_unit": "kg/3.3m²"
+    },
+    {
+      "term": "stage:생육중기(1~2월)",
+      "coefficient": -0.4199616344969528,
+      "standard_error": 0.2900861137808339,
+      "p_value": 0.15406551494339715,
+      "ci95_lower": -1.0029115053859714,
+      "ci95_upper": 0.16298823639206594,
+      "ci_method": "cluster_t_G_minus_1_new_export_extension",
+      "ci_degrees_of_freedom": 49,
+      "one_sd": null,
+      "input_unit": "indicator",
+      "coefficient_unit": "kg/3.3m²"
+    },
+    {
+      "term": "stage:생육중기(3~6월)",
+      "coefficient": 0.28277415665543687,
+      "standard_error": 0.22890460519930284,
+      "p_value": 0.2225957603511149,
+      "ci95_lower": -0.177226869617927,
+      "ci95_upper": 0.7427751829288007,
+      "ci_method": "cluster_t_G_minus_1_new_export_extension",
+      "ci_degrees_of_freedom": 49,
+      "one_sd": null,
+      "input_unit": "indicator",
+      "coefficient_unit": "kg/3.3m²"
+    },
+    {
+      "term": "stage:생육중기(9~10월)",
+      "coefficient": -0.914981957358828,
+      "standard_error": 0.26842836105484774,
+      "p_value": 0.001314078566770485,
+      "ci95_lower": -1.4544089446778368,
+      "ci95_upper": -0.3755549700398193,
+      "ci_method": "cluster_t_G_minus_1_new_export_extension",
+      "ci_degrees_of_freedom": 49,
+      "one_sd": null,
+      "input_unit": "indicator",
+      "coefficient_unit": "kg/3.3m²"
+    },
+    {
+      "term": "stage:생육초기",
+      "coefficient": -1.66031396313373,
+      "standard_error": 0.24912405250150696,
+      "p_value": 2.1952487783146066e-08,
+      "ci95_lower": -2.160947490014043,
+      "ci95_upper": -1.1596804362534172,
+      "ci_method": "cluster_t_G_minus_1_new_export_extension",
+      "ci_degrees_of_freedom": 49,
+      "one_sd": null,
+      "input_unit": "indicator",
+      "coefficient_unit": "kg/3.3m²"
+    }
+  ],
+  "within_coefficients": [
+    {
+      "variable": "day_temperature",
+      "original_name": "주간 평균온도",
+      "coefficient": -0.16844593953569317,
+      "standard_error": 0.07516054962837761,
+      "p_value": 0.030493697492996925,
+      "ci95_lower": -0.3753620197859284,
+      "ci95_upper": 0.005415980466542086,
+      "ci_method": "condition_bootstrap_2000_seed0",
+      "sign_agreement": 0.971,
+      "one_sd": 0.4757631498052824,
+      "input_unit": "°C",
+      "coefficient_unit": "kg/3.3m² per within 1SD",
+      "original_descriptive_flag": "경향"
+    },
+    {
+      "variable": "night_temperature",
+      "original_name": "야간 평균온도",
+      "coefficient": 0.123071642395037,
+      "standard_error": 0.08360596908388822,
+      "p_value": 0.14864418572416388,
+      "ci95_lower": -0.03875254195436318,
+      "ci95_upper": 0.3304615646448245,
+      "ci_method": "condition_bootstrap_2000_seed0",
+      "sign_agreement": 0.9365,
+      "one_sd": 0.4284092468173636,
+      "input_unit": "°C",
+      "coefficient_unit": "kg/3.3m² per within 1SD",
+      "original_descriptive_flag": "영향 불분명"
+    },
+    {
+      "variable": "day_humidity",
+      "original_name": "주간 평균습도",
+      "coefficient": 0.2819722924454891,
+      "standard_error": 0.10571852274422908,
+      "p_value": 0.010899917594772419,
+      "ci95_lower": 0.12592382573913805,
+      "ci95_upper": 0.5934126247682858,
+      "ci_method": "condition_bootstrap_2000_seed0",
+      "sign_agreement": 1.0,
+      "one_sd": 2.6745232682935622,
+      "input_unit": "%",
+      "coefficient_unit": "kg/3.3m² per within 1SD",
+      "original_descriptive_flag": "유의"
+    },
+    {
+      "variable": "co2",
+      "original_name": "잔존CO₂",
+      "coefficient": -0.10775931205837559,
+      "standard_error": 0.0632759383307081,
+      "p_value": 0.09613748288496443,
+      "ci95_lower": -0.24868145122927737,
+      "ci95_upper": 0.028073972164263432,
+      "ci_method": "condition_bootstrap_2000_seed0",
+      "sign_agreement": 0.941,
+      "one_sd": 29.874594211643192,
+      "input_unit": "ppm",
+      "coefficient_unit": "kg/3.3m² per within 1SD",
+      "original_descriptive_flag": "경향"
+    },
+    {
+      "variable": "irrigation_ec",
+      "original_name": "급액 EC",
+      "coefficient": 0.04075368954427401,
+      "standard_error": 0.05958353660777982,
+      "p_value": 0.4978383942644628,
+      "ci95_lower": -0.09336336997489239,
+      "ci95_upper": 0.17502812971543985,
+      "ci_method": "condition_bootstrap_2000_seed0",
+      "sign_agreement": 0.7325,
+      "one_sd": 0.07082335967646598,
+      "input_unit": "dS/m",
+      "coefficient_unit": "kg/3.3m² per within 1SD",
+      "original_descriptive_flag": "영향 불분명"
+    },
+    {
+      "variable": "irrigation_ph",
+      "original_name": "급액 pH",
+      "coefficient": -0.3220004057721809,
+      "standard_error": 0.08903550926692166,
+      "p_value": 0.0008102073619274967,
+      "ci95_lower": -0.49814361560481024,
+      "ci95_upper": -0.12967229424554114,
+      "ci_method": "condition_bootstrap_2000_seed0",
+      "sign_agreement": 0.9995,
+      "one_sd": 0.10270899634907586,
+      "input_unit": "무차원",
+      "coefficient_unit": "kg/3.3m² per within 1SD",
+      "original_descriptive_flag": "유의"
+    },
+    {
+      "variable": "irrigation_count",
+      "original_name": "급액횟수",
+      "coefficient": 0.5111265498795935,
+      "standard_error": 0.06610192074939385,
+      "p_value": 1.5546142390834553e-09,
+      "ci95_lower": 0.3745596852418004,
+      "ci95_upper": 0.6722464012041051,
+      "ci_method": "condition_bootstrap_2000_seed0",
+      "sign_agreement": 1.0,
+      "one_sd": 1.847645286154319,
+      "input_unit": "회",
+      "coefficient_unit": "kg/3.3m² per within 1SD",
+      "original_descriptive_flag": "유의"
+    }
+  ],
+  "analysis_rows": 117,
+  "analysis_cells": 42,
+  "source_rows": 127,
+  "source_cells": 50,
+  "within_r2": 0.5393225797658563,
+  "loco": {
+    "within_r2": 0.4286337842626686,
+    "held_out_cells": 42,
+    "interpretation": "보류 조건의 X/Y 평균과 전체 SD를 사용하는 조건 내 대비 검증. 신규 농가 절대 생산량 검증 아님"
+  },
+  "vif": [
+    {
+      "variable": "day_temperature",
+      "value": 1.4009890227208044
+    },
+    {
+      "variable": "night_temperature",
+      "value": 1.4297183917814609
+    },
+    {
+      "variable": "day_humidity",
+      "value": 1.1587994103464712
+    },
+    {
+      "variable": "co2",
+      "value": 1.053279737426328
+    },
+    {
+      "variable": "irrigation_ec",
+      "value": 1.1004704189752617
+    },
+    {
+      "variable": "irrigation_ph",
+      "value": 1.0956907528628612
+    },
+    {
+      "variable": "irrigation_count",
+      "value": 1.1274929347350795
+    }
+  ],
+  "sensitivity": [
+    {
+      "name": "기본 모델",
+      "within_r2": 0.5393225797658563,
+      "rows": 117,
+      "cells": 42,
+      "coefficients": [
+        {
+          "variable": "day_temperature",
+          "original_name": "주간 평균온도",
+          "coefficient": -0.16844593953569317,
+          "p_value": 0.030493697492996925
+        },
+        {
+          "variable": "night_temperature",
+          "original_name": "야간 평균온도",
+          "coefficient": 0.123071642395037,
+          "p_value": 0.14864418572416388
+        },
+        {
+          "variable": "day_humidity",
+          "original_name": "주간 평균습도",
+          "coefficient": 0.2819722924454891,
+          "p_value": 0.010899917594772419
+        },
+        {
+          "variable": "co2",
+          "original_name": "잔존CO₂",
+          "coefficient": -0.10775931205837559,
+          "p_value": 0.09613748288496443
+        },
+        {
+          "variable": "irrigation_ec",
+          "original_name": "급액 EC",
+          "coefficient": 0.04075368954427401,
+          "p_value": 0.4978383942644628
+        },
+        {
+          "variable": "irrigation_ph",
+          "original_name": "급액 pH",
+          "coefficient": -0.3220004057721809,
+          "p_value": 0.0008102073619274967
+        },
+        {
+          "variable": "irrigation_count",
+          "original_name": "급액횟수",
+          "coefficient": 0.5111265498795935,
+          "p_value": 1.5546142390834553e-09
+        }
+      ]
+    },
+    {
+      "name": "야간→새벽온도",
+      "within_r2": 0.5549575425696873,
+      "rows": 117,
+      "cells": 42,
+      "coefficients": [
+        {
+          "variable": "day_temperature",
+          "original_name": "주간 평균온도",
+          "coefficient": -0.18962001369503367,
+          "p_value": 0.02375550068163271
+        },
+        {
+          "variable": "dawn_temperature",
+          "original_name": "새벽 온도",
+          "coefficient": 0.18941195988370868,
+          "p_value": 0.029968615454148292
+        },
+        {
+          "variable": "day_humidity",
+          "original_name": "주간 평균습도",
+          "coefficient": 0.25771711087896065,
+          "p_value": 0.018869164267982564
+        },
+        {
+          "variable": "co2",
+          "original_name": "잔존CO₂",
+          "coefficient": -0.09875563547521235,
+          "p_value": 0.12383957824849874
+        },
+        {
+          "variable": "irrigation_ec",
+          "original_name": "급액 EC",
+          "coefficient": 0.04254973821740394,
+          "p_value": 0.5149516436097491
+        },
+        {
+          "variable": "irrigation_ph",
+          "original_name": "급액 pH",
+          "coefficient": -0.3193665031917956,
+          "p_value": 0.0008989466778086269
+        },
+        {
+          "variable": "irrigation_count",
+          "original_name": "급액횟수",
+          "coefficient": 0.5036581124162645,
+          "p_value": 7.115180585332242e-09
+        }
+      ]
+    },
+    {
+      "name": "급액횟수→1일 급액량",
+      "within_r2": 0.5011054831811589,
+      "rows": 117,
+      "cells": 42,
+      "coefficients": [
+        {
+          "variable": "day_temperature",
+          "original_name": "주간 평균온도",
+          "coefficient": -0.29548886301321725,
+          "p_value": 0.005289236442441546
+        },
+        {
+          "variable": "night_temperature",
+          "original_name": "야간 평균온도",
+          "coefficient": 0.10807606071257268,
+          "p_value": 0.2235033554728343
+        },
+        {
+          "variable": "day_humidity",
+          "original_name": "주간 평균습도",
+          "coefficient": 0.26805291385850427,
+          "p_value": 0.002303102315174441
+        },
+        {
+          "variable": "co2",
+          "original_name": "잔존CO₂",
+          "coefficient": -0.08383356783270478,
+          "p_value": 0.2781256893995535
+        },
+        {
+          "variable": "irrigation_ec",
+          "original_name": "급액 EC",
+          "coefficient": -0.004223942508099681,
+          "p_value": 0.9574280381617439
+        },
+        {
+          "variable": "irrigation_ph",
+          "original_name": "급액 pH",
+          "coefficient": -0.206217755557886,
+          "p_value": 0.0449858143733794
+        },
+        {
+          "variable": "irrigation_daily",
+          "original_name": "1일 급액량",
+          "coefficient": 0.5130113375751459,
+          "p_value": 2.170787851361305e-06
+        }
+      ]
+    },
+    {
+      "name": "급액량 변수 제외",
+      "within_r2": 0.308894758461974,
+      "rows": 117,
+      "cells": 42,
+      "coefficients": [
+        {
+          "variable": "day_temperature",
+          "original_name": "주간 평균온도",
+          "coefficient": -0.2721173657039169,
+          "p_value": 0.0040689048164807545
+        },
+        {
+          "variable": "night_temperature",
+          "original_name": "야간 평균온도",
+          "coefficient": 0.20072976247777588,
+          "p_value": 0.0893970252609792
+        },
+        {
+          "variable": "day_humidity",
+          "original_name": "주간 평균습도",
+          "coefficient": 0.3388969884888427,
+          "p_value": 0.002289401517721413
+        },
+        {
+          "variable": "co2",
+          "original_name": "잔존CO₂",
+          "coefficient": -0.12694648012732912,
+          "p_value": 0.15110827802676471
+        },
+        {
+          "variable": "irrigation_ec",
+          "original_name": "급액 EC",
+          "coefficient": 0.1739883186862069,
+          "p_value": 0.046869930664979166
+        },
+        {
+          "variable": "irrigation_ph",
+          "original_name": "급액 pH",
+          "coefficient": -0.3518123229965432,
+          "p_value": 0.0010506811134229615
+        }
+      ]
+    }
+  ],
+  "methodology": {
+    "source_cells": [
+      6,
+      8,
+      10,
+      13
+    ],
+    "cell_index_base": 0,
+    "standardization_ddof": 1,
+    "covariance": "원본 조건 군집 강건 표준오차와 n-k 보정 유지; 흡수 고정효과 자유도 별도 미차감",
+    "external_ci": "원본 SE에서 G-1 자유도의 t 구간을 새로 계산. 원본 저장 CI로 주장하지 않음"
+  },
+  "limitations": [
+    "조건별 기준표 요약 행이며 독립적인 농가 관측 표본이 아님",
+    "생산량 kg/3.3m²의 집계 기간 미확인",
+    "급액량의 주당/면적당 대상과 집계 기준 미확인, 1회 급액량 명칭/단위 불일치",
+    "추가 원본 Excel·농가 파일·현장 라벨 미확보",
+    "저장/로딩 내부 일치 검증은 실제 농가 성능 평가가 아님",
+    "회귀계수는 인과효과/개별 농가 수확량 증가량이 아님",
+    "조건 독립성과 요약 행 가중치 미검증, p-value와 CI는 농가 모집단 검증이 아님"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "review_version": "team_documents_review_v1",
+  "review_scope": "서지/선택 원출처 대조. 조원 문서 전체를 공식 문서/검증된 위험 규칙으로 승인하지 않음",
+  "verified_matches": {
+    "D1:1": {"url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002633215", "kind": "research_article", "verification": "2020년 제목/저자/권호/DOI와 초록 확인. HWPX 모든 수치/주장 전수 대조 아님"},
+    "D1:3": {"url": "https://www.rda.go.kr/webzine/2020/10/sub2-4.html", "kind": "official_rda_source", "verification": "공식 원문에서 제목·잎마름역병 증상/환기·배수 설명 확인. HWPX의 위험 임계치 전부를 검증하지 않음"},
+    "D1:4": {"url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-820/SPES-820.pdf", "kind": "official_extension_source", "verification": "현재 접근 가능한 SPES-820의 p2 잎곰팡이 습도/증상, p3 잿빛곰팡이 습도/온도 설명 확인. HWPX가 인용한 발행 버전과 동일성은 미확인"},
+    "D2:1": {"url": "https://www.publications.gov.on.ca/store/20170501121/Free_Download_Files/302001.pdf", "kind": "official_manual_candidate", "verification": "선행 조원 노트북의 후보 URL. 이번 HWPX는 제목/도메인만 제시하여 정확한 판본/본문 대조 미완료"},
+    "D2:3": {"url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-820/SPES-820.pdf", "kind": "official_extension_source", "verification": "D1:4와 같은 현재 원문 일부 확인. 실제 온실 발병/조원 사례 수치 검증 아님"},
+    "D2:4": {"url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11157410", "kind": "research_article", "verification": "이문행(2022), 31(4), 376-383 서지/초록 확인. 실험 잎 결로시간과 온실 공기 상대습도 대리 조건을 동일시하지 않음. 9시간 전체 조건 전수 대조 대기"},
+    "D2:7": {"url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002280728", "kind": "research_article", "verification": "2017년 26(4), 418-423 서지/초록 검색 결과 확인. 직접 원문 재접속은 실패, 배액 pH 5-7의 일반 허용 기준 여부 미확인"}
+  },
+  "related_not_identical_source": {
+    "declared_reference": "D2:6 농촌진흥청, 토마토 양액조성과 급배액 관리",
+    "related_url": "https://www.rda.go.kr/middlePopOpenPopNongsaroDBView.do?no=2181",
+    "verification": "관련 공식 순환식 수경재배 페이지에는 급액 EC 등 특정 조건에서 배액률 20-30%가 제시됨. HWPX의 정확한 원출처/유럽계 코이어 3.4와 동일한 근거로 확정하지 않음"
+  },
+  "remaining_references": "추출한 각 원문 참고문헌 항목을 유지. URL/판본/페이지가 없거나 불명확한 항목은 not_verified로 기록",
+  "image_license": "문서의 PlantVillage CC0 주장은 별도 라이선스 대조 미완료. 이미지를 재배포하거나 실제 온실 사진으로 사용하지 않음"
+}

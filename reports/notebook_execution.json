@@ -1,0 +1,17 @@
+[
+  {
+    "notebook": "01_preprocessing.ipynb",
+    "executed_code_cells": 4,
+    "errors": 0
+  },
+  {
+    "notebook": "02_benchmark_eda.ipynb",
+    "executed_code_cells": 5,
+    "errors": 0
+  },
+  {
+    "notebook": "03_reference_comparison.ipynb",
+    "executed_code_cells": 4,
+    "errors": 0
+  }
+]

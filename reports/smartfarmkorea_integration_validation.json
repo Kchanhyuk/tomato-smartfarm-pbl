@@ -1,0 +1,554 @@
+{
+  "summary": {
+    "stage": "5-4B",
+    "target": "F03",
+    "farms_integrated": 1,
+    "environment_rows": 42,
+    "growth_rows": 31,
+    "existing_csv_rows": 37,
+    "existing_csv_columns": 30,
+    "environment_variables": 15,
+    "row_order_without_trimming": {
+      "mode": "row_order_no_trimming",
+      "output_rows": 42,
+      "existing_rows_compared": 37,
+      "existing_rows_not_compared": 0,
+      "extra_output_rows": 5,
+      "all_columns_equal_rows": 0,
+      "all_columns_different_rows": 37,
+      "environmental_equal_rows": 0,
+      "environmental_different_rows": 37,
+      "environment_cells": 555,
+      "environment_equal_including_missing": 224,
+      "environment_both_missing": 200,
+      "environment_equal_observed": 24,
+      "environment_different_cells": 331,
+      "per_variable": {
+        "내부-내부CO2": {
+          "equal_including_missing": 35,
+          "both_missing": 35,
+          "different": 2
+        },
+        "내부-누적일사량(가공_내부)": {
+          "equal_including_missing": 35,
+          "both_missing": 35,
+          "different": 2
+        },
+        "내부-이슬점온도": {
+          "equal_including_missing": 35,
+          "both_missing": 35,
+          "different": 2
+        },
+        "내부-내부습도": {
+          "equal_including_missing": 35,
+          "both_missing": 35,
+          "different": 2
+        },
+        "내부-내부일사량": {
+          "equal_including_missing": 35,
+          "both_missing": 35,
+          "different": 2
+        },
+        "내부-내부온도": {
+          "equal_including_missing": 25,
+          "both_missing": 25,
+          "different": 12
+        },
+        "토양-토양EC": {
+          "equal_including_missing": 0,
+          "both_missing": 0,
+          "different": 37
+        },
+        "토양-수분함량": {
+          "equal_including_missing": 0,
+          "both_missing": 0,
+          "different": 37
+        },
+        "양액-배지무게": {
+          "equal_including_missing": 1,
+          "both_missing": 0,
+          "different": 36
+        },
+        "양액-배지온도": {
+          "equal_including_missing": 0,
+          "both_missing": 0,
+          "different": 37
+        },
+        "양액-(양액)배액EC": {
+          "equal_including_missing": 2,
+          "both_missing": 0,
+          "different": 35
+        },
+        "양액-(양액)공급량": {
+          "equal_including_missing": 18,
+          "both_missing": 0,
+          "different": 19
+        },
+        "양액-(양액)배액량": {
+          "equal_including_missing": 0,
+          "both_missing": 0,
+          "different": 37
+        },
+        "양액-양액수온": {
+          "equal_including_missing": 0,
+          "both_missing": 0,
+          "different": 37
+        },
+        "양액-(양액)배액PH": {
+          "equal_including_missing": 3,
+          "both_missing": 0,
+          "different": 34
+        }
+      }
+    },
+    "row_order_reproduction": {
+      "mode": "row_order_trim_from_first_growth_week",
+      "output_rows": 37,
+      "existing_rows_compared": 37,
+      "existing_rows_not_compared": 0,
+      "extra_output_rows": 0,
+      "all_columns_equal_rows": 37,
+      "all_columns_different_rows": 0,
+      "environmental_equal_rows": 37,
+      "environmental_different_rows": 0,
+      "environment_cells": 555,
+      "environment_equal_including_missing": 555,
+      "environment_both_missing": 205,
+      "environment_equal_observed": 350,
+      "environment_different_cells": 0,
+      "per_variable": {
+        "내부-내부CO2": {
+          "equal_including_missing": 37,
+          "both_missing": 35,
+          "different": 0
+        },
+        "내부-누적일사량(가공_내부)": {
+          "equal_including_missing": 37,
+          "both_missing": 35,
+          "different": 0
+        },
+        "내부-이슬점온도": {
+          "equal_including_missing": 37,
+          "both_missing": 35,
+          "different": 0
+        },
+        "내부-내부습도": {
+          "equal_including_missing": 37,
+          "both_missing": 35,
+          "different": 0
+        },
+        "내부-내부일사량": {
+          "equal_including_missing": 37,
+          "both_missing": 35,
+          "different": 0
+        },
+        "내부-내부온도": {
+          "equal_including_missing": 37,
+          "both_missing": 30,
+          "different": 0
+        },
+        "토양-토양EC": {
+          "equal_including_missing": 37,
+          "both_missing": 0,
+          "different": 0
+        },
+        "토양-수분함량": {
+          "equal_including_missing": 37,
+          "both_missing": 0,
+          "different": 0
+        },
+        "양액-배지무게": {
+          "equal_including_missing": 37,
+          "both_missing": 0,
+          "different": 0
+        },
+        "양액-배지온도": {
+          "equal_including_missing": 37,
+          "both_missing": 0,
+          "different": 0
+        },
+        "양액-(양액)배액EC": {
+          "equal_including_missing": 37,
+          "both_missing": 0,
+          "different": 0
+        },
+        "양액-(양액)공급량": {
+          "equal_including_missing": 37,
+          "both_missing": 0,
+          "different": 0
+        },
+        "양액-(양액)배액량": {
+          "equal_including_missing": 37,
+          "both_missing": 0,
+          "different": 0
+        },
+        "양액-양액수온": {
+          "equal_including_missing": 37,
+          "both_missing": 0,
+          "different": 0
+        },
+        "양액-(양액)배액PH": {
+          "equal_including_missing": 37,
+          "both_missing": 0,
+          "different": 0
+        }
+      }
+    },
+    "week_number_candidate": {
+      "mode": "research_same_week_number",
+      "output_rows": 31,
+      "existing_rows_compared": 31,
+      "existing_rows_not_compared": 6,
+      "extra_output_rows": 0,
+      "all_columns_equal_rows": 27,
+      "all_columns_different_rows": 4,
+      "environmental_equal_rows": 27,
+      "environmental_different_rows": 4,
+      "environment_cells": 465,
+      "environment_equal_including_missing": 429,
+      "environment_both_missing": 181,
+      "environment_equal_observed": 248,
+      "environment_different_cells": 36,
+      "per_variable": {
+        "내부-내부CO2": {
+          "equal_including_missing": 31,
+          "both_missing": 31,
+          "different": 0
+        },
+        "내부-누적일사량(가공_내부)": {
+          "equal_including_missing": 31,
+          "both_missing": 31,
+          "different": 0
+        },
+        "내부-이슬점온도": {
+          "equal_including_missing": 31,
+          "both_missing": 31,
+          "different": 0
+        },
+        "내부-내부습도": {
+          "equal_including_missing": 31,
+          "both_missing": 31,
+          "different": 0
+        },
+        "내부-내부일사량": {
+          "equal_including_missing": 31,
+          "both_missing": 31,
+          "different": 0
+        },
+        "내부-내부온도": {
+          "equal_including_missing": 31,
+          "both_missing": 26,
+          "different": 0
+        },
+        "토양-토양EC": {
+          "equal_including_missing": 27,
+          "both_missing": 0,
+          "different": 4
+        },
+        "토양-수분함량": {
+          "equal_including_missing": 27,
+          "both_missing": 0,
+          "different": 4
+        },
+        "양액-배지무게": {
+          "equal_including_missing": 27,
+          "both_missing": 0,
+          "different": 4
+        },
+        "양액-배지온도": {
+          "equal_including_missing": 27,
+          "both_missing": 0,
+          "different": 4
+        },
+        "양액-(양액)배액EC": {
+          "equal_including_missing": 27,
+          "both_missing": 0,
+          "different": 4
+        },
+        "양액-(양액)공급량": {
+          "equal_including_missing": 27,
+          "both_missing": 0,
+          "different": 4
+        },
+        "양액-(양액)배액량": {
+          "equal_including_missing": 27,
+          "both_missing": 0,
+          "different": 4
+        },
+        "양액-양액수온": {
+          "equal_including_missing": 27,
+          "both_missing": 0,
+          "different": 4
+        },
+        "양액-(양액)배액PH": {
+          "equal_including_missing": 27,
+          "both_missing": 0,
+          "different": 4
+        }
+      }
+    },
+    "candidate_status": "research_candidate_unverified_week_definition",
+    "confirmed_status": "blocked_week_definition_unconfirmed",
+    "confirmed_rows": 0,
+    "blocked_strategies": {
+      "same_week": "blocked_week_definition_unconfirmed",
+      "same_date": "blocked_date_definition_unconfirmed",
+      "survey_period": "blocked_period_definition_unconfirmed",
+      "cycle_week": "blocked_week_definition_unconfirmed"
+    },
+    "operational_default": null,
+    "candidate_unmatched_growth": 0,
+    "candidate_unmatched_environment": 11,
+    "excluded_environment_in_replay": 5,
+    "replay_environment_only_rows": 6,
+    "existing_undated_rows": 6,
+    "growth_missing_weeks": [
+      33,
+      34
+    ],
+    "mismatch_rows": 4,
+    "mismatch_cells": 36,
+    "mismatch_week_number_shifts": [
+      2
+    ],
+    "model_input_reviews": {
+      "legacy_replay": {
+        "input_order": [
+          "irrigation_daily",
+          "stem_diameter",
+          "inflorescence_height"
+        ],
+        "variables": [
+          {
+            "variable": "irrigation_daily",
+            "required": true,
+            "source": "supply_amount_unconfirmed",
+            "rows": 37,
+            "missing": 0,
+            "zero_count": 19,
+            "unit_status": "미확인: 모델의 1일 급액량으로 매핑하지 않음",
+            "model_unit": "cc/day (원문)",
+            "below_training": null,
+            "above_training": null,
+            "outside_training": null,
+            "status": "blocked_unit_and_aggregation_unconfirmed"
+          },
+          {
+            "variable": "stem_diameter",
+            "required": true,
+            "source": "stem_diameter",
+            "rows": 37,
+            "missing": 6,
+            "zero_count": 0,
+            "unit_status": "표기 단위 일치; 조사 정의/시점 미확인",
+            "model_unit": "mm",
+            "training_min": 4.9,
+            "training_max": 13.6,
+            "below_training": 0,
+            "above_training": 0,
+            "outside_training": 0,
+            "status": "numeric_range_review_only_not_a_diagnosis"
+          },
+          {
+            "variable": "inflorescence_height",
+            "required": true,
+            "source": "inflorescence_height",
+            "rows": 37,
+            "missing": 6,
+            "zero_count": 1,
+            "unit_status": "표기 단위 일치; 조사 정의/시점 미확인",
+            "model_unit": "cm",
+            "training_min": 7.4,
+            "training_max": 28.8,
+            "below_training": 1,
+            "above_training": 7,
+            "outside_training": 8,
+            "status": "numeric_range_review_only_not_a_diagnosis"
+          }
+        ],
+        "ready_for_model": false,
+        "temporal_join_verified": false,
+        "actual_yield_available": false,
+        "predictions_generated": false,
+        "metrics_computed": false,
+        "service_use_allowed": false
+      },
+      "research_week_number_candidate": {
+        "input_order": [
+          "irrigation_daily",
+          "stem_diameter",
+          "inflorescence_height"
+        ],
+        "variables": [
+          {
+            "variable": "irrigation_daily",
+            "required": true,
+            "source": "supply_amount_unconfirmed",
+            "rows": 31,
+            "missing": 0,
+            "zero_count": 19,
+            "unit_status": "미확인: 모델의 1일 급액량으로 매핑하지 않음",
+            "model_unit": "cc/day (원문)",
+            "below_training": null,
+            "above_training": null,
+            "outside_training": null,
+            "status": "blocked_unit_and_aggregation_unconfirmed"
+          },
+          {
+            "variable": "stem_diameter",
+            "required": true,
+            "source": "stem_diameter",
+            "rows": 31,
+            "missing": 0,
+            "zero_count": 0,
+            "unit_status": "표기 단위 일치; 조사 정의/시점 미확인",
+            "model_unit": "mm",
+            "training_min": 4.9,
+            "training_max": 13.6,
+            "below_training": 0,
+            "above_training": 0,
+            "outside_training": 0,
+            "status": "numeric_range_review_only_not_a_diagnosis"
+          },
+          {
+            "variable": "inflorescence_height",
+            "required": true,
+            "source": "inflorescence_height",
+            "rows": 31,
+            "missing": 0,
+            "zero_count": 1,
+            "unit_status": "표기 단위 일치; 조사 정의/시점 미확인",
+            "model_unit": "cm",
+            "training_min": 7.4,
+            "training_max": 28.8,
+            "below_training": 1,
+            "above_training": 7,
+            "outside_training": 8,
+            "status": "numeric_range_review_only_not_a_diagnosis"
+          }
+        ],
+        "ready_for_model": false,
+        "temporal_join_verified": false,
+        "actual_yield_available": false,
+        "predictions_generated": false,
+        "metrics_computed": false,
+        "service_use_allowed": false
+      }
+    },
+    "service_use_allowed": false,
+    "model_inference": false,
+    "model_training": false,
+    "week_definition_confirmed": false,
+    "environment_periods_known": false,
+    "time_leakage_checked": false,
+    "actual_model_metrics_computed": false,
+    "other_farms_integrated": false,
+    "ui_changed": false,
+    "source_manifest_sha256": "18f7afff4aa5c83fe828bb70f77027c5a225f902424a81ba34b4b641b8ac40d5"
+  },
+  "validation": {
+    "stage": "5-4B",
+    "version": "sfk_integration_review_v1",
+    "python": "3.12.14",
+    "tests": [
+      {
+        "suite": "test_benchmark",
+        "tests": 19,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "web_checks",
+        "tests": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "dashboard_checks",
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "visualization_checks",
+        "tests": 10,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "input_checks",
+        "tests": 10,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "model_review_checks",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "model_artifact_checks",
+        "tests": 10,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "new_team_data_checks",
+        "tests": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "smartfarmkorea_checks",
+        "tests": 17,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "smartfarmkorea_integration_checks",
+        "tests": 26,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      }
+    ],
+    "notebook_execution": {
+      "local_executed": true,
+      "code_cells": 4,
+      "errors": 0,
+      "colab_executed": false
+    },
+    "regression_tests_use_reference_refit": true,
+    "protected_files": 248,
+    "preserved_unchanged": true,
+    "git_state_unchanged": true,
+    "service_use_allowed_all_false": true,
+    "code_sha256": {
+      "scripts/reproduce_smartfarmkorea_integration.py": "0a6935c1f5a002e696ef769a93e917de2526deb7ddb8d878397f083cbaece29c",
+      "src/smartfarmkorea/integration.py": "9c5351962dfffb81cf18fbcc10633990bf05fbe18b4c40710d9c6d3c588d761e",
+      "src/smartfarmkorea/integration_report.py": "1adbbfc465c271b038e054b99c81f57d3037a9b2b897add2758f76255f4837fe",
+      "src/smartfarmkorea/integration_review.py": "4cab77f8104f6cc9c67a31d479f79615d31a00f9fbb9b1ed961e552310985782",
+      "tests/smartfarmkorea_integration_checks.py": "73d68a7e1f355f9ec77d4157ec81bf3082889544a841bc5444277fa4c2e55518"
+    }
+  }
+}

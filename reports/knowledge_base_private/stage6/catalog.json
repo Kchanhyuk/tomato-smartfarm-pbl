@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "files": {
+    "document_manifest.json": "cb0b33e5b5dd75822b63aff5ae7a4618f484e0a728cc7cd3df33434553cc5c0c",
+    "verified_knowledge.json": "be6d4668cd98294be0b621248cbc70bdefdd44d96ca13903bf661d2d2c15e505"
+  },
+  "source_path": "docs/knowledge_base/official_sources/29 토마토_저화질_단면.pdf",
+  "source_sha256": "70a46a767fd4cadd2b5b3a9470bb0b6cb4677742e7dfea2c0ef7d6b023ff1c7f",
+  "redistribution_allowed": false
+}

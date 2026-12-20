@@ -1,0 +1,23 @@
+﻿kind,field,dtype,required,locator
+environment,수집일자,timestamp,필수,Contents/section0.xml table 2
+environment,농가아이디,varchar(20),필수,Contents/section0.xml table 2
+environment,작기번호,numeric(10),필수,Contents/section0.xml table 2
+environment,품목코드,varchar(20),필수,Contents/section0.xml table 2
+environment,단체표준 분류명,varchar(200),필수,Contents/section0.xml table 2
+environment,단체표준 항목명,varchar(200),필수,Contents/section0.xml table 2
+environment,단체표준 항목2명,varchar(200),선택,Contents/section0.xml table 2
+environment,장비명,varchar(200),필수,Contents/section0.xml table 2
+environment,단위,varchar(20),필수,Contents/section0.xml table 2
+environment,측정값,"numeric(10, 2)",필수,Contents/section0.xml table 2
+growth,농가아이디,varchar(20),필수,Contents/section0.xml table 9
+growth,작기번호,numeric(10),필수,Contents/section0.xml table 9
+growth,품목코드,varchar(20),필수,Contents/section0.xml table 9
+growth,조사일자,varchar(8),필수,Contents/section0.xml table 9
+growth,주차,numeric(5),필수,Contents/section0.xml table 9
+growth,표본번호,numeric(10),필수,Contents/section0.xml table 9
+growth,단체표준 분류명,varchar(200),필수,Contents/section0.xml table 9
+growth,단체표준 항목명,varchar(200),필수,Contents/section0.xml table 9
+growth,단체표준 항목2명,varchar(200),선택,Contents/section0.xml table 9
+growth,조사명,varchar(200),필수,Contents/section0.xml table 9
+growth,단위,varchar(20),필수,Contents/section0.xml table 9
+growth,측정값,"numeric(10, 2)",필수,Contents/section0.xml table 9

@@ -1,0 +1,238 @@
+{
+  "rows": 120,
+  "cells": 43,
+  "features": [
+    "생장길이",
+    "줄기굵기",
+    "화방높이",
+    "일일 평균온도",
+    "주간 평균온도",
+    "야간 평균온도",
+    "새벽 온도",
+    "주간 평균습도",
+    "잔존CO2",
+    "급액횟수",
+    "급액 EC",
+    "급액 pH",
+    "1회 급액량",
+    "1일 급액량"
+  ],
+  "class_counts": {
+    "not_lower": 77,
+    "lower": 43
+  },
+  "experiments": {
+    "original_cohort_centering": {
+      "logistic": {
+        "accuracy": 0.825,
+        "recall": 0.7906976744186046,
+        "precision": 0.7391304347826086,
+        "f1": 0.7640449438202247,
+        "confusion_matrix": [
+          [
+            65,
+            12
+          ],
+          [
+            9,
+            34
+          ]
+        ],
+        "folds": [
+          {
+            "fold": 0,
+            "train_rows": 95,
+            "test_rows": 25,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 1,
+            "train_rows": 95,
+            "test_rows": 25,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 2,
+            "train_rows": 97,
+            "test_rows": 23,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 3,
+            "train_rows": 97,
+            "test_rows": 23,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 4,
+            "train_rows": 96,
+            "test_rows": 24,
+            "overlapping_cells": 0
+          }
+        ]
+      },
+      "random_forest": {
+        "accuracy": 0.8333333333333334,
+        "recall": 0.7906976744186046,
+        "precision": 0.7555555555555555,
+        "f1": 0.7727272727272727,
+        "confusion_matrix": [
+          [
+            66,
+            11
+          ],
+          [
+            9,
+            34
+          ]
+        ],
+        "folds": [
+          {
+            "fold": 0,
+            "train_rows": 95,
+            "test_rows": 25,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 1,
+            "train_rows": 95,
+            "test_rows": 25,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 2,
+            "train_rows": 97,
+            "test_rows": 23,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 3,
+            "train_rows": 97,
+            "test_rows": 23,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 4,
+            "train_rows": 96,
+            "test_rows": 24,
+            "overlapping_cells": 0
+          }
+        ]
+      }
+    },
+    "train_only_stage_centering_sensitivity": {
+      "logistic": {
+        "accuracy": 0.7583333333333333,
+        "recall": 0.7209302325581395,
+        "precision": 0.6458333333333334,
+        "f1": 0.6813186813186813,
+        "confusion_matrix": [
+          [
+            60,
+            17
+          ],
+          [
+            12,
+            31
+          ]
+        ],
+        "folds": [
+          {
+            "fold": 0,
+            "train_rows": 95,
+            "test_rows": 25,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 1,
+            "train_rows": 95,
+            "test_rows": 25,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 2,
+            "train_rows": 97,
+            "test_rows": 23,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 3,
+            "train_rows": 97,
+            "test_rows": 23,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 4,
+            "train_rows": 96,
+            "test_rows": 24,
+            "overlapping_cells": 0
+          }
+        ]
+      },
+      "random_forest": {
+        "accuracy": 0.7333333333333333,
+        "recall": 0.627906976744186,
+        "precision": 0.627906976744186,
+        "f1": 0.627906976744186,
+        "confusion_matrix": [
+          [
+            61,
+            16
+          ],
+          [
+            16,
+            27
+          ]
+        ],
+        "folds": [
+          {
+            "fold": 0,
+            "train_rows": 95,
+            "test_rows": 25,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 1,
+            "train_rows": 95,
+            "test_rows": 25,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 2,
+            "train_rows": 97,
+            "test_rows": 23,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 3,
+            "train_rows": 97,
+            "test_rows": 23,
+            "overlapping_cells": 0
+          },
+          {
+            "fold": 4,
+            "train_rows": 96,
+            "test_rows": 24,
+            "overlapping_cells": 0
+          }
+        ]
+      }
+    }
+  },
+  "dummy": {
+    "accuracy": 0.6416666666666667,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0,
+    "confusion_matrix": [
+      [
+        77,
+        0
+      ],
+      [
+        43,
+        0
+      ]
+    ]
+  }
+}

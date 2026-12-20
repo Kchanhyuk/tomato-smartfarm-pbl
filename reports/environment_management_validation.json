@@ -1,0 +1,189 @@
+{
+  "stage": "6",
+  "created_at": "2026-12-20T05:46:17.694837+00:00",
+  "tests": [
+    {
+      "suite": "test_benchmark",
+      "tests": 19,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "web_checks",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "dashboard_checks",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "visualization_checks",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "input_checks",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "model_review_checks",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "model_artifact_checks",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "new_team_data_checks",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "smartfarmkorea_checks",
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "smartfarmkorea_integration_checks",
+      "tests": 26,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "smartfarmkorea_multiscale_checks",
+      "tests": 32,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "factor_research_checks",
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "factor_research_refinement_checks",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "yield_research_checks",
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "growth_research_checks",
+      "tests": 21,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "knowledge_checks",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "management_checks",
+      "tests": 20,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    }
+  ],
+  "total": 259,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "protected_files": 909,
+  "protected_unchanged": true,
+  "current_run_files": 153,
+  "current_run_unchanged": true,
+  "git_index_tracking_unchanged": true,
+  "service_use_allowed": false,
+  "actual_farm_inference": false,
+  "chatbot_implemented": false,
+  "browser": {
+    "pc": "unverified",
+    "mobile": "unverified"
+  },
+  "user_growth_pc": {
+    "variant": "original_condition_centering",
+    "training_row": "mid_11_12_003",
+    "class": 0,
+    "probabilities": {
+      "0": 0.8697,
+      "1": 0.1303
+    },
+    "confusion_matrix": [
+      [
+        66,
+        11
+      ],
+      [
+        9,
+        34
+      ]
+    ],
+    "verified": [
+      "performance_cards",
+      "importance",
+      "download_button_visible",
+      "original_variant_test"
+    ],
+    "unverified": [
+      "fixed_stage_screen_run",
+      "downloaded_json_contents",
+      "mobile"
+    ]
+  },
+  "passed": true
+}

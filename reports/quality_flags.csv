@@ -1,0 +1,163 @@
+﻿reference_id,source_file,source_row,variable,rule,detail,action
+mid_09_10_003,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,3,growth_length,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_03_06_008,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,8,growth_length,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_03_06_032,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,32,growth_length,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_09_10_005,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,5,stem_diameter,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_09_10_011,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,11,stem_diameter,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_11_12_018,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,18,stem_diameter,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_09_10_011,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,11,inflorescence_height,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_09_10_017,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,17,inflorescence_height,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_11_12_018,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,18,inflorescence_height,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+late_07_08_004,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,4,inflorescence_height,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_09_10_007,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,7,daily_temperature,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_09_10_011,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,11,daily_temperature,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_11_12_010,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,10,daily_temperature,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+late_07_08_003,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,3,daily_temperature,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+late_07_08_011,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,11,daily_temperature,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+late_07_08_013,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,13,daily_temperature,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_09_10_011,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,11,night_temperature,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+late_07_08_013,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,13,night_temperature,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_09_10_007,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,7,dawn_temperature,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_09_10_011,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,11,dawn_temperature,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+late_07_08_013,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,13,dawn_temperature,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_09_10_004,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,4,day_humidity,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_11_12_032,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,32,day_humidity,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+late_07_08_003,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,3,day_humidity,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_11_12_018,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,18,co2,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_11_12_026,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,26,co2,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_01_02_016,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,16,co2,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+late_07_08_003,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,3,co2,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_11_12_004,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,4,irrigation_count,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_11_12_010,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,10,irrigation_count,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_01_02_009,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,9,irrigation_count,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_03_06_003,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,3,irrigation_count,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_11_12_011,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,11,irrigation_ec,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_01_02_005,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,5,irrigation_ec,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_01_02_011,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,11,irrigation_ec,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_09_10_018,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,18,irrigation_ph,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_03_06_011,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,11,irrigation_ph,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+late_07_08_003,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,3,irrigation_ph,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_11_12_008,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,8,irrigation_per_event,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_11_12_015,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,15,irrigation_per_event,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_01_02_021,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,21,irrigation_per_event,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+late_07_08_003,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,3,irrigation_per_event,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_09_10_005,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,5,irrigation_daily,stage_iqr_screen,시기별 1.5 IQR 밖; 통계적 검토 후보이며 오류 아님,원값 보존; 원자료/집계 방식 확인
+mid_11_12_010,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,10,daily_temperature,temperature_consistency,동일 집계라면 일평균은 주야간 평균 사이여야 함,원값 보존; 원자료/집계 방식 확인
+mid_09_10_005,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,5,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_006,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,6,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_007,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,7,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_008,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,8,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_009,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,9,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_010,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,10,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_012,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,12,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_013,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,13,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_014,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,14,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_015,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,15,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_016,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,16,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_017,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,17,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_018,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,18,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_019,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,19,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_020,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,20,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_021,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,21,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_09_10_022,완숙토마토-생육중기(9~10월)_생산성향상모델.CSV,22,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_003,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,3,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_004,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,4,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_005,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,5,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_006,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,6,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_007,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,7,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_008,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,8,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_010,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,10,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_011,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,11,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_012,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,12,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_013,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,13,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_014,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,14,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_015,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,15,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_016,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,16,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_017,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,17,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_018,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,18,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_019,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,19,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_020,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,20,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_021,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,21,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_022,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,22,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_023,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,23,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_024,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,24,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_025,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,25,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_027,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,27,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_028,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,28,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_030,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,30,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_031,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,31,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_032,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,32,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_033,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,33,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_034,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,34,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_11_12_035,완숙토마토-생육중기(11~12월)_생산성향상모델.CSV,35,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_003,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,3,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_004,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,4,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_005,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,5,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_006,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,6,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_007,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,7,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_008,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,8,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_009,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,9,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_010,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,10,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_011,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,11,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_012,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,12,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_013,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,13,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_014,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,14,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_015,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,15,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_016,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,16,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_017,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,17,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_018,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,18,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_019,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,19,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_020,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,20,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_021,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,21,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_022,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,22,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_023,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,23,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_024,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,24,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_025,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,25,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_01_02_026,완숙토마토-생육중기(1~2월)_생산성향상모델.CSV,26,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_003,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,3,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_004,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,4,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_005,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,5,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_006,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,6,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_007,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,7,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_008,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,8,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_009,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,9,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_010,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,10,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_011,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,11,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_012,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,12,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_013,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,13,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_014,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,14,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_015,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,15,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_016,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,16,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_017,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,17,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_018,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,18,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_019,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,19,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_021,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,21,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_022,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,22,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_023,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,23,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_024,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,24,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_025,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,25,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_026,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,26,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_027,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,27,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_028,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,28,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_029,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,29,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_030,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,30,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_031,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,31,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_032,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,32,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_033,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,33,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_034,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,34,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_035,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,35,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_036,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,36,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_037,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,37,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+mid_03_06_038,완숙토마토-생육중기(3~6월)_생산성향상모델.CSV,38,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+late_07_08_003,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,3,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+late_07_08_004,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,4,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+late_07_08_005,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,5,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+late_07_08_006,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,6,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+late_07_08_007,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,7,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+late_07_08_008,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,8,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+late_07_08_009,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,9,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+late_07_08_010,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,10,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+late_07_08_011,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,11,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+late_07_08_012,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,12,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+late_07_08_013,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,13,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인
+late_07_08_014,완숙토마토-생육말기(7~8월)_생산성향상모델.CSV,14,irrigation_daily,irrigation_product_review,횟수×1회량과 1일량 불일치; 평균의 곱과 곱의 평균은 다를 수 있음,원값 보존; 원자료/집계 방식 확인

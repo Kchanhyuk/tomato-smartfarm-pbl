@@ -1,0 +1,13 @@
+{
+  "rows": 127,
+  "columns": 47,
+  "original_cells_checked": 2159,
+  "missing_cells": 26,
+  "duplicate_payload_rows": 0,
+  "condition_rectangles": 50,
+  "maximum_candidate_rows": 50,
+  "local_source_roundtrip": "passed",
+  "saved_csv_roundtrip": "passed",
+  "website_cell_audit": "not_completed",
+  "paper_full_text": "not_verified"
+}

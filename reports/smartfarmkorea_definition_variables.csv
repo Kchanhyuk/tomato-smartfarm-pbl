@@ -1,0 +1,87 @@
+﻿category,item,item2,name,unit,locator,required,meaning
+internalenvironment,carbondioxide,,내부CO2,ppm,Contents/section0.xml table 4,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+internalenvironment,cumulativesolarirradiation,,누적일사량,J/cm2,Contents/section0.xml table 4,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+internalenvironment,dewpointtemperature,,이슬점온도,℃,Contents/section0.xml table 4,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+internalenvironment,humidity,,내부습도,%,Contents/section0.xml table 4,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+internalenvironment,humidity,absolutehumidity,절대습도,g/m3,Contents/section0.xml table 4,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+internalenvironment,humidity,relativehumidity,상대습도,%,Contents/section0.xml table 4,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+internalenvironment,insolation,,내부일사량,W/m-2·s,Contents/section0.xml table 4,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+internalenvironment,temperature,,내부온도,℃,Contents/section0.xml table 4,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+watercultureenvironment,drainageelectricalconductivity,,(양액)배액EC,dS/m,Contents/section0.xml table 5,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+watercultureenvironment,drainageacidity,,(양액)배액PH,ph,Contents/section0.xml table 5,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+watercultureenvironment,drainagetemperature,,배액온도,℃,Contents/section0.xml table 5,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+watercultureenvironment,drainageweight,,배액무게,kg,Contents/section0.xml table 5,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+watercultureenvironment,nutrientsolutionelectricalconductivity,,(양액)공급EC,dS/m,Contents/section0.xml table 5,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+watercultureenvironment,nutrientsolutionacidity,,(양액)공급PH,ph,Contents/section0.xml table 5,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+watercultureenvironment,soilmoisture,,지습,%,Contents/section0.xml table 5,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+watercultureenvironment,substratetemperature,,배지온도,℃,Contents/section0.xml table 5,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+watercultureenvironment,substrateweight,,배지무게,kg,Contents/section0.xml table 5,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+externalenvironment,rainfalldetection,,강우감지,Y/N,Contents/section0.xml table 6,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+externalenvironment,insolation,,외부일사량,w/㎡,Contents/section0.xml table 6,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+externalenvironment,temperature,,외부온도,℃,Contents/section0.xml table 6,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+externalenvironment,humidity,,외부습도,%,Contents/section0.xml table 6,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+externalenvironment,winddirection,,외부풍향,°,Contents/section0.xml table 6,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+externalenvironment,windspeed,,외부풍속,m/s,Contents/section0.xml table 6,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+externalenvironment,cumulativesolarirradiation,,누적일사량(가공_외부),J/cm2,Contents/section0.xml table 6,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+externalenvironment,dewpointtemperature,,이슬점온도,℃,Contents/section0.xml table 6,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+rootzoneenvironment,plantationelectricalconductivity,,토양EC,dS/m,Contents/section0.xml table 7,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+rootzoneenvironment,plantationacidity,,토양PH,ph,Contents/section0.xml table 7,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+rootzoneenvironment,soilmoisture,,지습,%,Contents/section0.xml table 7,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+rootzoneenvironment,subsurfacetemperature,,지중온도,℃,Contents/section0.xml table 7,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+3wayvalve,supplywatertemperature,,3WAY벨브공급수온도,도,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+boiler,workingstate,,보일러 작동여부,ON/OFF,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+circulationfan,workingstatus,,유동팬작동상태,Y/N,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+circulationfan,workingstate,,유동팬작동여부,ON/OFF,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+co2generator,workingstatus,,CO2발생장치작동상태,Y/N,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+co2generator,workingstate,,CO2발생장치작동여부,ON/OFF,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+cooler,workingstate,,냉방기작동여부,ON/OFF,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+exhaustfan,workingstatus,,배기팬작동상태,Y/N,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+exhaustfan,workingstate,,배기팬작동여부,ON/OFF,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+fumigator,workingstatus,,훈증기작동상태,Y/N,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+fumigator,workingstate,,훈증기작동여부,ON/OFF,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+humiditymanagementdevice,workingstate,humidification,가습 작동여부,ON/OFF,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+shadingscreen,openingrate,,차광커튼개도,%,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+shadingscreen,workingstatus,,차광커튼작동상태,Y/N,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+sideheatinsulatincurtain,openingrate,,단열커튼(측면) 개도율,%,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+sidevent,openingrate,leftsingle,좌측일중측창 개도,%,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+sidevent,openingrate,rightsingle,우측일중측창 개도,%,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+sidevent,openingrate,rightdouble,우측이중측창 개도,%,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+sidevent,workingstate,leftsingle,좌측일중측창 작동여부,ON/OFF,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+supplementallight,workingstatus,,보광등작동상태,Y/N,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+supplementallight,workingstate,,보광등작동여부,ON/OFF,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+themalscreen,openingrate,,보온커튼개도,%,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+topheatinsulatingcurtain,openingrate,,단열커튼(천정) 개도율,%,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+topvent,openingrate,leftsingle,좌측일중천창 개도,%,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+topvent,openingrate,rightsingle,우측일중천창 개도,%,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+topvent,openingrate,leftdouble,좌측이중천창 개도,%,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+topvent,openingrate,rightdouble,우측이중천창 개도,%,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+topvent,workingstate,leftsingle,좌측일중천창 작동여부,ON/OFF,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+topvent,workingstate,rightsingle,우측일중천창 작동여부,ON/OFF,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+topvent,workingstate,leftdouble,좌측이중천창 작동여부,ON/OFF,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+topvent,workingstate,rightdouble,우측이중천창 작동여부,ON/OFF,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+topvent,workingstate,rearsingle,후측일중천창 작동여부,ON/OFF,Contents/section0.xml table 8,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+steminfo,plantheight,,초장,mm,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+steminfo,growthlength,,생장길이,mm,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+steminfo,stemdiameter,,줄기직경,mm,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+steminfo,crowndiameter,,관부직경,mm,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+steminfo,nodenumber,,마디수,마디,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+plantobjectinfo,fruitsnumber,,열매수,개,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+plantobjectinfo,fruitingnumber,,착과수,개,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+leafinfo,leaflength,,옆장,mm,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+leafinfo,leafwidth,,옆폭,mm,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+leafinfo,leafnumber,,옆수,개,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+leafinfo,petiolelength,,엽병장,mm,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+fruitinfo,fruitdiameter,,과경,mm,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+fruitinfo,fruitweight,,과중,g,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+fruitinfo,fruitlength,,과장,mm,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+fruitinfo,harvestnodeid,,수확마디(화방),마디/화방,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+flowerinfo,floweringnodeid,,개화마디(화방),마디/화방,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+flowerinfo,flowertop,,개화높이,mm,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+flowerinfo,flowernumber,,꽃수,개,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+flowerclusterinfo,flowerclustertop,,화방높이,mm,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+flowerclusterinfo,clusterfruitingnumber,n (1~n),화방착과수n,개,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+flowerclusterinfo,clusterbloomingflowernumber,n (1~n),화방개화수n,개,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+flowerclusterinfo,clusterflowernumber,floret,화방 꽃수(소화수),개,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+internodeinfo,internodelength,n (1~n),절간장n,mm,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+internodeinfo,internodefruitingnumber,n (1~n),절간착과수n,개,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음
+internodeinfo,internodefemaleflowernumber,n (1~n),절간암꽃수n,개,Contents/section0.xml table 10,측정 항목별 필수/선택 지정 없음,항목명 수준; 상세 조사/집계 방법 없음

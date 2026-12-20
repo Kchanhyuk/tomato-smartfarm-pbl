@@ -1,0 +1,167 @@
+{
+  "summary": {
+    "stage": "5-4B_extension_and_5-4C",
+    "farms": 9,
+    "plastic_farms": 8,
+    "glass_farms": 1,
+    "new_hour_daily_files": 18,
+    "hourly_records": 60179,
+    "daily_records": 2523,
+    "invalid_timestamps": 0,
+    "duplicate_timestamps": 0,
+    "absent_hourly_records": 818,
+    "primary_7d_rows": 229,
+    "official_integrated_rows": 0,
+    "figures": 69,
+    "benchmark_selected_rows": 0,
+    "service_use_allowed": false,
+    "assumptions": {
+      "clock": "원문 시간대 미기재; source-local-clock를 Asia/Seoul로 연구 가정, UTC변환 없음",
+      "hourly_interval": "[라벨시각, +1시간) 보수적 구간 가정; 센서 원시/실제 이용가능시각은 미확인",
+      "main_window": "조사일 전7일00시~조사일00시 미만, 조사 당일 제외; 1일/14일 민감도",
+      "minimum_coverage": ".75, 24*기간 기대 시간 수 대비 변수별 유효수; .5/1.0 민감도, 결측 보간 없음",
+      "units": "환경은 정의서 후보 단위이며 원문 기재 없음. 급액량 환산/누적 총량 해석 금지",
+      "correlations": "농가 내 Spearman, 최소8쌍·p값 없음; 14일 초과 조사 공백의 차분 제외"
+    }
+  },
+  "validation": {
+    "stage": "5-4B_extension_5-4C",
+    "python": "3.12.14",
+    "packages": {
+      "pandas": "3.0.1",
+      "numpy": "2.3.5",
+      "openpyxl": "3.1.5",
+      "matplotlib": "3.11.2",
+      "nbclient": "0.11.0"
+    },
+    "tests": [
+      {
+        "suite": "test_benchmark",
+        "tests": 19,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "web_checks",
+        "tests": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "dashboard_checks",
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "visualization_checks",
+        "tests": 10,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "input_checks",
+        "tests": 10,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "model_review_checks",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "model_artifact_checks",
+        "tests": 10,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "new_team_data_checks",
+        "tests": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "smartfarmkorea_checks",
+        "tests": 17,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "smartfarmkorea_integration_checks",
+        "tests": 26,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      },
+      {
+        "suite": "smartfarmkorea_multiscale_checks",
+        "tests": 32,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": true
+      }
+    ],
+    "notebook_execution": [
+      {
+        "name": "06_multiscale_validation.ipynb",
+        "local_executed": true,
+        "code_cells": 4,
+        "errors": 0,
+        "colab_executed": false
+      },
+      {
+        "name": "07_actual_farm_eda.ipynb",
+        "local_executed": true,
+        "code_cells": 4,
+        "errors": 0,
+        "colab_executed": false
+      }
+    ],
+    "new_farm_model_training": false,
+    "new_farm_model_inference": false,
+    "validation_mode": "existing_artifact_tests_only",
+    "reused_analysis_artifacts": 472,
+    "notebook_execution_from_previous_full_run": true,
+    "actual_colab_verified": false,
+    "regression_tests_include_reference_refit": true,
+    "protected_files": 316,
+    "preserved_unchanged": true,
+    "git_state_unchanged": true,
+    "service_use_allowed_all_false": true,
+    "test_maintenance_files": 1,
+    "code_sha256": {
+      "src/smartfarmkorea/farm_analysis.py": "212a3808cb27ff501943f58e594977eb10d456ea3d5692784e9c8e4086ffa590",
+      "src/smartfarmkorea/farm_plots.py": "7fc7787bd81764b7c918053cfcd28f6a009420d897fd2174a646900eabe760dd",
+      "src/smartfarmkorea/multiscale.py": "3e9126b2f1acd2646336819f59b50c96000bfc68f408a3fa09c3274673246a6b",
+      "src/smartfarmkorea/multiscale_notebooks.py": "60008a013d1023a225b2e1e274961c2df0a01f15ad0cc2b2adad72c206277ba2",
+      "src/smartfarmkorea/multiscale_reporting.py": "daf891241a58503176ed1b6b5b55528f06a15854cf6f729fe3897461231174b0",
+      "src/smartfarmkorea/multiscale_workflow.py": "17b11156512d10a31ac0d16ab58f0252831d6e4fcf62dcbd4dd13d9a0fac91ae",
+      "scripts/analyze_smartfarmkorea_multiscale.py": "3e1866581f5007981010897c0780538407c9d0858971a4084577df60dcec16da",
+      "tests/smartfarmkorea_integration_checks.py": "0d6925962988555022e612681d887d0e096afe08d2ebc9a3b7d1e3d89c74d793",
+      "tests/smartfarmkorea_multiscale_checks.py": "a30798091a83bf03d3eb08a49b8ea4102768e3fdee764f4a4d6196ad53842a6c"
+    }
+  }
+}

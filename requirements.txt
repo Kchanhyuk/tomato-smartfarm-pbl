@@ -1,0 +1,10 @@
+# Python 3.12.14 로컬 검증 버전. 배포용은 이 파일을 requirements.txt로 사용한다.
+streamlit==1.68.0
+plotly==6.9.0
+matplotlib==3.11.2
+numpy==2.3.5
+pandas==3.0.1
+scikit-learn==1.10.0
+scipy==1.18.1
+joblib==1.6.0
+google-genai==2.34.0

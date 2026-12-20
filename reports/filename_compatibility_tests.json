@@ -1,0 +1,58 @@
+{
+  "variants": [
+    {
+      "variant": "nfc_upper",
+      "tests_run": 19,
+      "failures": 0,
+      "errors": 0,
+      "passed": true
+    },
+    {
+      "variant": "nfc_lower",
+      "tests_run": 19,
+      "failures": 0,
+      "errors": 0,
+      "passed": true
+    },
+    {
+      "variant": "nfd_upper",
+      "tests_run": 19,
+      "failures": 0,
+      "errors": 0,
+      "passed": true
+    },
+    {
+      "variant": "nfd_lower",
+      "tests_run": 19,
+      "failures": 0,
+      "errors": 0,
+      "passed": true
+    },
+    {
+      "variant": "nfd_mixed_case",
+      "tests_run": 19,
+      "failures": 0,
+      "errors": 0,
+      "passed": true
+    },
+    {
+      "variant": "mixed_unicode_and_case",
+      "tests_run": 19,
+      "failures": 0,
+      "errors": 0,
+      "passed": true
+    }
+  ],
+  "case_sensitive_glob": true,
+  "original_and_processed_bytes_unchanged": true,
+  "preserved_file_sha256": {
+    "data/완숙토마토-생육말기(7~8월)_생산성향상모델.CSV": "5dc1c31a4e0816cb5d3623010df4141fc358715f83edece32a759a5877d4249e",
+    "data/완숙토마토-생육중기(11~12월)_생산성향상모델.CSV": "c5da9a6d73ff7f04361f4a5517bb4b46f4b3a2a787f5aa2979986a764ce32186",
+    "data/완숙토마토-생육중기(1~2월)_생산성향상모델.CSV": "b0f1a1111538804ddff0424d02ba8ba483103b61569cb96fc9d9a40f7c41c436",
+    "data/완숙토마토-생육중기(3~6월)_생산성향상모델.CSV": "8c20a83ae53207fa3a88013cf1612739cf0cae7fb437070806dcfff5cc02f268",
+    "data/완숙토마토-생육중기(9~10월)_생산성향상모델.CSV": "28a1c2dcbf8743a5a13e7d6f684c7e81bf0b5b256086e4cf983b921d7afec5bd",
+    "data/완숙토마토-생육초기_생산성향상모델.CSV": "164a98148bae1c0d45668a7167cdc78f4429db39ced8bc9283c50882c152590d",
+    "data/processed/tomato_benchmark.csv": "2e9788c7b9d6d4c7d5ec89a521b1000c64a84b4190be04d356550bcf0aaf81ef"
+  },
+  "live_google_colab_execution": "not_run"
+}

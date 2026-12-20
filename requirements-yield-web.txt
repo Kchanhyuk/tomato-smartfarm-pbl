@@ -1,0 +1,7 @@
+# 저장 모델 환경과 같은 Python 3.12 사용. 기존 requirements 및 모델 산출물은 변경하지 않는다.
+-r requirements.txt
+numpy==2.3.5
+pandas==3.0.1
+scikit-learn==1.10.0
+joblib==1.6.0
+scipy==1.18.1

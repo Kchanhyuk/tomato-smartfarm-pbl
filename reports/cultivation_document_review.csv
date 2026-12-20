@@ -1,0 +1,9 @@
+﻿path,type,sha256,bytes,status,paragraphs,image_objects,tables,duplicate_of,origin_verified
+docs/knowledge_base/official_sources/29 토마토_저화질_단면.pdf,official_pdf,70a46a767fd4cadd2b5b3a9470bb0b6cb4677742e7dfea2c0ef7d6b023ff1c7f,13411860,text_and_table_candidates,,,178,,
+docs/knowledge_base/cultivation/생리적 특성.hwp,user_hwp,8e4431d4fab3feabd58623204a736688adc3ca7b0e5766749c567624fd253649,15360,extracted_partial_layout,61,0,0,,False
+docs/knowledge_base/cultivation/식물적 특성.hwp,user_hwp,91768286a20469024676e00657cd20ff0d782a0b86bfa850d5404bc04e76a739,41984,extracted_partial_layout,58,1,0,,False
+docs/knowledge_base/cultivation/일반토마토 재배.hwp,user_hwp,c42001664cba58ad98faf14de47bc1780eb6048cc83062b81f9df3d74c0db9bf,1021440,extracted_partial_layout,295,11,0,,False
+docs/knowledge_base/cultivation/일반토마토.hwp,user_hwp,b8d94f8ec0ce62c38d90c876fb5320c58fb04dd5b7f13e9e1563b8f155d036e8,1021440,extracted_partial_layout,295,11,0,docs/knowledge_base/cultivation/일반토마토 재배.hwp,False
+docs/knowledge_base/cultivation/환경에 대한 적응성.hwp,user_hwp,f51347a5fef1ece3be8a8e3fc124f85c97525f130bebf4453c19aa722b3552eb,16384,extracted_partial_layout,59,0,0,,False
+docs/knowledge_base/team_documents/온실토마토_주요_병과_장해.hwpx,team_compilation,22bebb593f05f7ade5457b6652be9a85c5d69d581dbbe18f3867daebd6eda447,165163,xml_extracted,,,,,False
+docs/knowledge_base/team_documents/토마토_생육장해_위험_정리_급배액포함 (1).hwpx,team_compilation,279da25cc97ab3fcc4ac9b73adc354bcfef3d59f03030180ad3e13c0fbc25ef2,738652,xml_extracted,,,,,False

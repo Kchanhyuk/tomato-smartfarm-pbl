@@ -1,0 +1,16 @@
+{
+  "growth_length": 19.641666666666666,
+  "stem_diameter": 9.240833333333335,
+  "inflorescence_height": 18.9725,
+  "daily_temperature": 19.206666666666667,
+  "day_temperature": 22.006666666666668,
+  "night_temperature": 16.586666666666666,
+  "dawn_temperature": 16.285714285714285,
+  "day_humidity": 77.15916666666665,
+  "co2": 439.4453781512605,
+  "irrigation_count": 12.07563025210084,
+  "irrigation_ec": 2.537731092436975,
+  "irrigation_ph": 5.7526890756302524,
+  "irrigation_per_event": 81.29824561403508,
+  "irrigation_daily": 945.6386554621848
+}

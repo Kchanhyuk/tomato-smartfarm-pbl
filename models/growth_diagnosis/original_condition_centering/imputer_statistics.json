@@ -1,0 +1,34 @@
+{
+  "feature_order": [
+    "growth_length",
+    "stem_diameter",
+    "inflorescence_height",
+    "daily_temperature",
+    "day_temperature",
+    "night_temperature",
+    "dawn_temperature",
+    "day_humidity",
+    "co2",
+    "irrigation_count",
+    "irrigation_ec",
+    "irrigation_ph",
+    "irrigation_per_event",
+    "irrigation_daily"
+  ],
+  "training_medians": [
+    -0.08333333333333215,
+    0.04999999999999982,
+    0.016666666666669272,
+    -0.016666666666667496,
+    0.0,
+    -0.016666666666667496,
+    0.033333333333333215,
+    0.0,
+    -2.0,
+    0.0,
+    4.440892098500626e-16,
+    0.009999999999999787,
+    0.0,
+    0.0
+  ]
+}

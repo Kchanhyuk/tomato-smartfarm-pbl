@@ -1,0 +1,114 @@
+{
+  "stage": "5-4A",
+  "scope": "weekly_XLSX_audit_only",
+  "user_confirmed_xlsx_instead_of_csv": true,
+  "source_csv_18_available": false,
+  "python": "3.12.14",
+  "packages": {
+    "pandas": "3.0.1",
+    "numpy": "2.3.5",
+    "openpyxl": "3.1.5"
+  },
+  "source_rows_exported": false,
+  "new_farm_model_training": false,
+  "new_farm_model_inference": false,
+  "model_artifacts_regenerated": false,
+  "ui_changed": false,
+  "regression_tests_include_reference_refit_and_inference": true,
+  "raw_sensor_cadence_verified": false,
+  "colab_verified": false,
+  "browser_verified": false,
+  "source_rights_verified": false,
+  "remote_git_verified": false,
+  "tests": [
+    {
+      "suite": "benchmark",
+      "tests": 19,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "web",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "dashboard",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "visualization",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "input",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "model_review",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "model_artifacts",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "new_team_data",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "suite": "smartfarmkorea",
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    }
+  ],
+  "protected_files": 221,
+  "preserved_unchanged": true,
+  "git_staged_state_unchanged": true,
+  "service_use_allowed_all_false": true,
+  "verified_service_flags": 13,
+  "farms": 9,
+  "source_files": 18,
+  "quality_rows": 239,
+  "mapping_rows": 153,
+  "audit_version": "5-4A-weekly-xlsx-v1",
+  "audit_code_sha256": {
+    "src/smartfarmkorea/audit.py": "c867e4ddcb481fe495310c75ffc6f9c94b4f4c61472fa5bccc6395c5ca7c3906",
+    "src/smartfarmkorea/report.py": "7cd22ccbdca15776a2703ebf88e0864b381173c8c7f2c4d1d67b98c2f13d0c10",
+    "scripts/audit_smartfarmkorea.py": "6318722be76065931098cb7a3be98d740d651c9e39ceadf37c07876d739bb684",
+    "scripts/fetch_smartfarmkorea_metadata.py": "921b6e0492417c47cb08737ef3eec386c1135ce0b437945dddb5251efd62385b",
+    "tests/smartfarmkorea_checks.py": "c5a0189d3ee294b671f035c30077b69e87b31487a50c481ae28f9363cf39bc0f"
+  }
+}
