@@ -26,6 +26,8 @@ def init_session():
     stamp=identity(st.session_state)
     if st.session_state.get('flow_farm_identity')!=stamp:
         for item in st.session_state.get('flow_results',{}).values():item['selected']=False
+        for key in list(st.session_state):
+            if key.startswith('wf_link_'):st.session_state.pop(key,None)
         st.session_state['flow_farm_identity']=stamp
 
 def reset(prefix,kind):
@@ -54,7 +56,7 @@ def result_view(kind,item):
     st.success('연구 계산 완료 · 입력·모델이 같으면 메뉴 이동/다운로드 후에도 유지됩니다.')
     if kind=='rf':
         st.metric('생산량 순위 대리 클래스',str(item['payload']['predicted_class']))
-        st.write('대리 클래스 확률',item['payload']['class_probabilities'])
+        st.write('대리 클래스 확률',{str(k):f'{v:.2%}' for k,v in item['payload']['class_probabilities'].items()})
     elif kind=='rule':st.write(item['payload'])
     with st.expander('실제 전달 입력·모델 출력 상세'):
         st.write(item['payload'])
@@ -192,7 +194,10 @@ def rf_main(root,frame,b):
         st.plotly_chart(confusion_figure(b,variant),width='stretch')
         if st.button('저장 변수 중요도 조회',key=p+'importance'):
             response=inspect_growth_model(root,variant)
-            if response.status=='research_info':st.plotly_chart(importance_figure(response.output),width='stretch')
+            st.session_state['flow_importance']=(variant,b.fingerprint,response)
+        importance=st.session_state.get('flow_importance')
+        if importance and importance[:2]==(variant,b.fingerprint) and importance[2].status=='research_info':
+            st.plotly_chart(importance_figure(importance[2].output),width='stretch')
         st.write(b.metadata['limitations'])
 
 def rule_main(frame):
@@ -217,7 +222,7 @@ def risk_main(root):
         raw=st.session_state.get(p+'raw')
     else:raw=next(x for x in cases if x.parent.name==choice).read_bytes()
     bridge=st.checkbox('3시간 이하 값 결측 보간 민감도 분석',key=p+'bridge')
-    sig=fingerprint(dict(data=hashlib.sha256(raw).hexdigest() if raw else None,bridge=bridge));model='final_report_rules_v1'
+    sig=fingerprint(dict(data=hashlib.sha256(raw).hexdigest() if raw else None,bridge=bridge));model=hashlib.sha256((Path(__file__).parent/'final_studies.py').read_bytes()).hexdigest()
     if st.button('시간별 위험 환경 분석',key=p+'run',disabled=raw is None):
         try:
             h,q=prepare_hourly(read_csv(raw),bridge=bridge);ev=risk_events(h)

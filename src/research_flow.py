@@ -46,8 +46,11 @@ def validated_links(root,state,frame=None):
     return out
 
 def study_references(state):
+    import hashlib
+    from pathlib import Path
     item=state.get('flow_results',{}).get('risk')
     if not item or not item.get('reference_selected') or not all(state.get(k)==v for k,v in item.get('controls',{}).items()):return {}
+    if item['model']!=hashlib.sha256((Path(__file__).parent/'final_studies.py').read_bytes()).hexdigest():return {}
     data=item['payload'];h=data['hourly'];events=data['events']
     return {'risk':{'자료명':data['case'],'분석 시작':str(h.index.min()),'분석 종료':str(h.index.max()),'위험 환경 구간 수':len(events),'해석 범위':'독립 연구 사례 · 현재 농가의 발병 판정 아님'}}
 
