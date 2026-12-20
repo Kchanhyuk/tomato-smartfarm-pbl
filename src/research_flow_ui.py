@@ -236,7 +236,7 @@ def risk_main(root):
         if len(h):st.dataframe(recent_risks(ev,h.index[-1]+pd.Timedelta(hours=1)),hide_index=True)
         for k,label,unit in [('temperature','내부 온도','℃'),('humidity','내부 습도','%')]:
             plot=h[[k]].reset_index();plot.columns=['측정 시각',label]
-            st.plotly_chart(px.line(plot,x='측정 시각',y=label,color_discrete_sequence=GREEN,labels={label:label+' ('+unit+')'}),width='stretch')
+            st.plotly_chart(px.line(plot,x='측정 시각',y=label,render_mode='svg',color_discrete_sequence=GREEN,labels={label:label+' ('+unit+')'}),width='stretch')
         st.download_button('위험 환경 구간 CSV',ev.to_csv(index=False).encode('utf-8-sig'),'risk_events.csv','text/csv')
         def select_reference():item['reference_selected']=st.session_state['wf_risk_reference']
         st.checkbox('현재 농가 결과와 분리하여 환경관리·로컬 상담의 독립 연구 참고로 선택',value=item.get('reference_selected',False),key='wf_risk_reference',on_change=select_reference)

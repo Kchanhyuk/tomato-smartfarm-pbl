@@ -77,3 +77,17 @@ class FlowTests(unittest.TestCase):
         a.button(key='wf_rule_run').click().run();self.assertEqual(len(a.exception),0)
         self.assertIn('rule',a.session_state['flow_results'])
         a.number_input(key='wf_rule_stem_diameter').set_value(12).run();self.assertNotIn('rule',a.session_state['flow_results'])
+    def test_hourly_charts_use_svg_without_webgl(self):
+        import plotly.express as px
+        original=px.line;figures=[]
+        def capture(*args,**kwargs):
+            figure=original(*args,**kwargs);figures.append(figure);return figure
+        a=self.goto(self.app(),5)
+        a.selectbox(key='wf_risk_source').select('F01').run()
+        with patch('src.research_flow_ui.px.line',side_effect=capture):
+            a.button(key='wf_risk_run').click().run()
+        self.assertEqual(len(a.exception),0)
+        self.assertEqual(len(figures),2)
+        for figure in figures:
+            self.assertGreater(len(figure.data[0].x),1000)
+            self.assertTrue(all(trace.type=='scatter' for trace in figure.data))

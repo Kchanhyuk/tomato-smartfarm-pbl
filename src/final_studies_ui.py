@@ -86,7 +86,7 @@ def growth_panels(root,frame):
                     st.caption('조원 최종 보고서 코드4의 관리 방향을 조건부 점검으로 제시합니다. 재배 방식·생육 단계·외기 조건을 확인한 뒤 적용하며 농약 처방이나 자동 제어 명령이 아닙니다.')
                     if len(h):st.dataframe(recent_risks(fixed,h.index[-1]+pd.Timedelta(hours=1)),hide_index=True,width='stretch')
                     for variable,unit in [('temperature','℃'),('humidity','%')]:
-                        st.plotly_chart(px.line(h.reset_index(),x=h.index.name or 'index',y=variable,labels={variable:unit}),width='stretch')
+                        st.plotly_chart(px.line(h.reset_index(),x=h.index.name or 'index',y=variable,render_mode='svg',labels={variable:unit}),width='stretch')
                     st.download_button('위험 환경 구간 CSV',fixed.to_csv(index=False).encode('utf-8-sig'),'environment_events.csv','text/csv')
                 except (ValueError,KeyError) as exc:st.error(str(exc))
 
