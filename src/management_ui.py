@@ -93,6 +93,13 @@ def render_research(root,links,go_to,knowledge):
 
 def render_management(root,frame,go_to):
     st.title('환경관리 개선안')
+    with st.expander('최종 연구 확장 · 병해 예방과 센서·환경 기록 관리'):
+        st.write('시간대별 고습·결로가 확인되면 환기·제습·순환팬 운전과 실제 잎 젖음, 배수 상태를 함께 점검하세요. '
+                 '병해 증상 확인 없이 환경 기록만으로 발병을 확정하거나 약제를 처방하지 않습니다.')
+        st.write('온도가 이슬점보다 낮게 기록되거나 습도가 장기간 고정되면 센서 점검 전 수치 처방을 보류하세요. '
+                 '연구 보고서의 센서 필터·지속시간·등급은 임의 탐색 기준을 포함하며 공식 경보 기준이 아닙니다.')
+        st.button('규칙·시간 기록 연구 분석으로 이동',key='final_management_growth',on_click=go_to,args=('생육 이상 진단',))
+        st.button('조사 시점별 생산량 연구 재현으로 이동',key='final_management_yield',on_click=go_to,args=('수확량 예측',))
     st.caption('현재 측정값·재배 조건과 공식 문헌을 함께 검토하여 유지할 관리와 조건부 개선 방법을 확인하세요.')
     record=st.session_state.get('farm_record');knowledge=load_knowledge(root);links=research_links(root)
     evidence=load_evidence(root)

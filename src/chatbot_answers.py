@@ -102,6 +102,11 @@ def compose_answer(context,mode,question,previous_topics=(),documents=None):
     for doc in references.values():
         parts.append(dict(text=doc.body+'\n적용 조건: '+doc.scope+'\n한계: '+doc.limitations,
             evidence_ids=[doc.knowledge_id],kind='공식 문헌' if doc.source_type=='official' else '조원 연구'))
+    if any(word in question for word in ('주별','조사 시점','위험 환경','생육 유형')):
+        parts.append(dict(text='조사 시점별 생산량 재현은 수확량 예측 페이지에서 원 코드와 단위 교정 결과를 분리해 확인할 수 있습니다. '
+            '생육 유형은 생육 이상 진단 페이지의 ±1.5 SD 연구 규칙이며 RF 대리 분류와 다릅니다. '
+            '병·장해 위험 환경은 시간 기록의 연속구간 분석이 필요하며 평균값으로 발생 여부나 지속시간을 계산하지 않습니다. '
+            '이 별도 연구 사례를 현재 농가의 실제 수확량·병해 판정으로 자동 연결하지 않습니다.',evidence_ids=[],kind='연구 기능 안내'))
     warnings=list(context['corpus'].notices)
     if mode=='general':warnings.append('일반 상담의 문헌 참고 범위이며 현재 농가의 최적 설정값·정상 판정이 아닙니다.')
     return dict(origin='local_search',summary=summary,parts=parts,references=[d.metadata() for d in references.values()],

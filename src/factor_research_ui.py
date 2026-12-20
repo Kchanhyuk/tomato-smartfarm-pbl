@@ -36,6 +36,16 @@ def render_factor_research(root, frame, go_to):
                f"{analysis['analysis_rows']}행·{analysis['analysis_cells']}구간입니다. 행 수는 농가 수가 아닙니다. "
                'R²와 LOCO는 기준표 내부 검증 결과이며 실제 농가 예측 정확도가 아닙니다.')
     st.subheader('환경 요인과 생산량의 조건 내 관계')
+    if frame is not None:
+        with st.expander('최종 보고서 · 동일 조건 내 상위/하위 기준 그룹'):
+            keys=['stage_id','solar_radiation_lower','solar_radiation_upper','outside_temperature_lower','outside_temperature_upper']
+            complete=frame.dropna(subset=['yield','day_temperature','night_temperature','day_humidity','co2','irrigation_ec','irrigation_ph','irrigation_count'])
+            grouped=complete.groupby(keys)['yield']
+            repeated=grouped.transform('count').gt(1)
+            upper=complete[repeated&complete['yield'].eq(grouped.transform('max'))]
+            lower=complete[repeated&complete['yield'].eq(grouped.transform('min'))]
+            st.dataframe(pd.DataFrame([{'항목':LABELS[k],'상위 그룹 평균':upper[k].mean(),'하위 그룹 평균':lower[k].mean()} for k in ['irrigation_count','day_humidity']]),hide_index=True,width='stretch')
+            st.caption('비교 상대가 있는 조건 칸의 관측된 기준 행 평균입니다. 동률은 모두 보존합니다. 그룹 평균의 특징이며 증감 처방·인과효과가 아닙니다.')
     sort_absolute = st.toggle('효과 절댓값 순으로 정렬', value=True, key='factor_sort_absolute')
     st.plotly_chart(effect_figure(analysis, sort_absolute=sort_absolute), width='stretch',
                     key='factor_effect_chart', config={'displaylogo': False})
@@ -46,6 +56,10 @@ def render_factor_research(root, frame, go_to):
     with st.expander('통계 분석표 및 CSV 다운로드'):
         table = statistics_table(analysis)
         shown = table.copy()
+        shown['연구 해석 분류']=[
+            '유의' if r['p_value'] is not None and r['p_value']<.05 and r['ci95_lower'] is not None and r['ci95_upper'] is not None and r['ci95_lower']*r['ci95_upper']>0
+            else '경향' if r['p_value'] is not None and r['p_value']<.1 else '불분명'
+            for r in analysis['within_coefficients']]
         for col in ('회귀계수(표준화)', '1SD 효과', '1SD 크기(원 단위)', '표준오차(군집)',
                     'p값(군집)', '95% CI 하한(부트스트랩)', '95% CI 상한(부트스트랩)', 'VIF'):
             shown[col] = shown[col].map(lambda v: number_text(None if pd.isna(v) else v))

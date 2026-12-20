@@ -60,6 +60,8 @@ def _stage_label(sid):return STAGES[STAGE_IDS.index(sid)]
 
 
 def render_growth_research(root,frame,go_to):
+    from .final_studies_ui import growth_panels
+    growth_panels(root,frame)
     st.title('생육 이상 진단')
     st.caption('민성님의 Random Forest 분류 연구 · 생산량 순위 대리 라벨')
     bundle=load_growth_bundle(root)

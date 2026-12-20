@@ -26,6 +26,8 @@ def _reset_test():
 
 
 def render_yield_research(root, go_to):
+    from .final_studies_ui import weekly_panel
+    weekly_panel(root)
     st.title('수확량 예측')
     st.caption('혜리님의 3변수 선형회귀 · 저장된 연구 결과 및 테스트 전용 시연')
     bundle = load_yield_bundle(root)

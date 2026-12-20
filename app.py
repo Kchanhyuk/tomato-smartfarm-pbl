@@ -1,6 +1,6 @@
+"""실행: streamlit run app.py"""
 import os
 os.environ["GEMINI_SHARED_BUDGET_ENABLED"] = "true"
-"""실행: streamlit run app.py"""
 from io import BytesIO
 from pathlib import Path
 
@@ -225,6 +225,8 @@ def render_dashboard(frame):
 
 
 def render_results(frame, dashboard):
+    from src.final_studies_ui import comparison_confirmation
+    comparison_confirmation(st.session_state.get('farm_record'))
     if dashboard:
         render_dashboard(frame)
         return
