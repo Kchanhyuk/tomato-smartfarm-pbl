@@ -26,6 +26,8 @@ def _reset_test():
 
 
 def render_yield_research(root, go_to):
+    from .research_flow_ui import yield_main
+    return yield_main(root,go_to)
     from .final_studies_ui import weekly_panel
     weekly_panel(root)
     st.title('수확량 예측')

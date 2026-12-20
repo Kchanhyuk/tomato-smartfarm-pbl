@@ -10,7 +10,9 @@ CONTROL_KEYS=frozenset({'chat_mode','chat_engine','chat_gen_ack',
 def retain_controls(state):
     """이미 존재하는 선택만 위젯 정리에서 분리. 버튼/업로더·미입력 기본값은 저장 안 함."""
     for key in list(state):
-        if key in CONTROL_KEYS or key.startswith(('candidate_','growth_value_','ds_scenario_')):
+        from .benchmark import METRICS
+        flow_control=key.startswith('wf_') and not key.startswith('wf_json_') and (key.endswith(tuple('_'+k for k in METRICS)+('_ack','_stage','_variant','_condition','_source','_bridge','_reference')) or key.startswith('wf_link_'))
+        if key in CONTROL_KEYS or key.startswith(('candidate_','growth_value_','ds_scenario_')) or flow_control:
             state[key]=state[key]
 
 def checkpoint_farm(state):

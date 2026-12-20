@@ -24,5 +24,8 @@ def build_chat_context(root,frame,state):
         candidate=state.get('chosen_reference_id'),confirmed=sorted(state.get('confirmed_variables',())),
         units=state.get('units_confirmed',False),context=asdict(ctx),corpus=corpus.fingerprint,
         results=results,analysis_identity=analysis['identity']))
-    return dict(record=record,corpus=corpus,analysis=analysis,identity=identity,
+    from .research_flow import validated_links,study_references
+    flow=validated_links(root,state,frame);studies=study_references(state)
+    identity=fingerprint(dict(base=identity,local_flow=flow,study_references=studies))
+    return dict(record=record,corpus=corpus,analysis=analysis,identity=identity,local_flow_results=flow,local_study_references=studies,
         units_confirmed=state.get('units_confirmed',False),confirmed_variables=tuple(state.get('confirmed_variables',())))

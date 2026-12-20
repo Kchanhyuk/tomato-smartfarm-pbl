@@ -93,6 +93,8 @@ def render_research(root,links,go_to,knowledge):
 
 def render_management(root,frame,go_to):
     st.title('환경관리 개선안')
+    from .research_flow_ui import management_results
+    management_results(root,frame)
     with st.expander('최종 연구 확장 · 병해 예방과 센서·환경 기록 관리'):
         st.write('시간대별 고습·결로가 확인되면 환기·제습·순환팬 운전과 실제 잎 젖음, 배수 상태를 함께 점검하세요. '
                  '병해 증상 확인 없이 환경 기록만으로 발병을 확정하거나 약제를 처방하지 않습니다.')
